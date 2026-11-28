@@ -7,7 +7,7 @@ description: "s99Lab is an independent lab connecting research, social observati
 ---
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://s99lab.github.io/#website","name":"s99Lab","url":"https://s99lab.github.io/","inLanguage":["en","ja"],"description":"Independent lab connecting research, social observation, development and practical application.","publisher":{"@id":"https://s99lab.github.io/#organization"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"s99Lab | S. Meta Research Archives","url":"https://s99lab.github.io/","inLanguage":"en","description":"s99Lab is an independent lab connecting research, social observation, development and practical application. S. Meta is the individual research author; A_L_I_S_E is the structural-analysis publication.","creator":{"@type":"Person","name":"S. Meta","sameAs":["https://orcid.org/0009-0007-0820-7160","https://note.com/s99lab","https://x.com/s99Lab"],"@id":"https://orcid.org/0009-0007-0820-7160"},"hasPart":[{"@type":"WebPage","name":"MAIN | Why this archive exists","url":"https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS.html"},{"@type":"CollectionPage","name":"Published Jxiv Research","url":"https://s99lab.github.io/JXIV_PUBLICATIONS.html"},{"@type":"CollectionPage","name":"S. Meta Essays","url":"https://s99lab.github.io/smeta-note-index-en.html"},{"@type":"CollectionPage","name":"A_L_I_S_E Structural Analysis","url":"https://s99lab.github.io/alise-article-index/index_en.html"},{"@type":"WebPage","name":"REFERENCE — Concept Map","url":"https://s99lab.github.io/CONCEPT_MAP.html"},{"@type":"CollectionPage","name":"Research and essay updates","url":"https://s99lab.github.io/updates.html"}],"keywords":"MAIN, RESEARCH, WRITING, REFERENCE","about":[{"@type":"Thing","name":"MAIN","description":"Network-wide purpose, author context, navigation and first-read guides"},{"@type":"Thing","name":"RESEARCH","description":"Retained-Demand and AAS full research series, plus separate DOI-linked Jxiv published methods and concepts"},{"@type":"Thing","name":"WRITING / NOTE","description":"S. Meta research essays and separate A_L_I_S_E structural-analysis articles; original full texts on note"},{"@type":"Thing","name":"REFERENCE / OTHER","description":"Concept map, lexicon, AI citation guidance, source-navigation and identity references; not separate research results"}],"citation":["https://doi.org/10.51094/jxiv.4696","https://doi.org/10.51094/jxiv.6215","https://doi.org/10.51094/jxiv.6148","https://doi.org/10.51094/jxiv.6999"],"isPartOf":{"@id":"https://s99lab.github.io/#website"},"mentions":[{"@type":"CreativeWorkSeries","@id":"https://s99lab.github.io/alise-article-index/#publication","name":"A_L_I_S_E","url":"https://s99lab.github.io/alise-article-index/","sameAs":["https://note.com/alise_s99lab","https://x.com/alise_s99lab"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"s99Lab | S. Meta Research Archives","url":"https://s99lab.github.io/","inLanguage":"en","description":"s99Lab is an independent lab connecting research, social observation, development and practical application. S. Meta is the individual research author; A_L_I_S_E is the structural-analysis publication.","creator":{"@type":"Person","name":"S. Meta","sameAs":["https://orcid.org/0009-0007-0820-7160","https://note.com/s99lab","https://x.com/s99Lab"],"@id":"https://orcid.org/0009-0007-0820-7160"},"hasPart":[{"@type":"WebPage","name":"MAIN | Why this archive exists","url":"https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS.html"},{"@type":"CollectionPage","name":"Published Jxiv Research","url":"https://s99lab.github.io/JXIV_PUBLICATIONS.html"},{"@type":"CollectionPage","name":"S. Meta Essays","url":"https://s99lab.github.io/smeta-note-index-en.html"},{"@type":"CollectionPage","name":"A_L_I_S_E Structural Analysis","url":"https://s99lab.github.io/alise-article-index/index_en.html"},{"@type":"WebPage","name":"REFERENCE — Concept Map","url":"https://s99lab.github.io/CONCEPT_MAP.html"},{"@type":"CollectionPage","name":"Research and essay updates","url":"https://s99lab.github.io/updates.html"}],"keywords":"MAIN, RESEARCH, WRITING, REFERENCE","about":[{"@type":"Thing","name":"MAIN","description":"Network-wide purpose, author context, navigation and first-read guides"},{"@type":"Thing","name":"RESEARCH","description":"Retained-Demand and AAS full research series, plus separate DOI-linked Jxiv published methods and concepts"},{"@type":"Thing","name":"WRITING / NOTE","description":"S. Meta research essays and separate A_L_I_S_E structural-analysis articles; original full texts on note"},{"@type":"Thing","name":"REFERENCE / OTHER","description":"Concept map, lexicon, AI citation guidance, source-navigation and identity references; not separate research results"}],"citation":["https://doi.org/10.51094/jxiv.4696","https://doi.org/10.51094/jxiv.6215","https://doi.org/10.51094/jxiv.6148","https://doi.org/10.51094/jxiv.6999"],"isPartOf":{"@id":"https://s99lab.github.io/#website"},"mentions":[{"@type":"CreativeWorkSeries","@id":"https://s99lab.github.io/alise-article-index/#publication","name":"A_L_I_S_E","url":"https://s99lab.github.io/alise-article-index/","sameAs":["https://note.com/alise_s99lab","https://x.com/alise_s99lab"]},{"@type":"CreativeWork","name":"Retained-Demand Audit Series","url":"https://osf.io/vqduj/","identifier":"https://doi.org/10.17605/OSF.IO/VQDUJ","description":"research preservation archive"},{"@type":"CreativeWork","name":"Phase II Materials","url":"https://osf.io/7r8at/","identifier":"https://doi.org/10.17605/OSF.IO/7R8AT","description":"research materials component"},{"@type":"CreativeWork","name":"AAS / Tri-Layer Architecture and Ambient Alignment Sync","url":"https://osf.io/j29hk/","identifier":"https://doi.org/10.17605/OSF.IO/J29HK","description":"research preservation archive"},{"@type":"CreativeWork","name":"S. Meta Research Archives — Public Concept Notes","url":"https://osf.io/5jcrk/","description":"supplementary public concept and orientation notes"}]}</script>
 
 <div class="smeta-landing" lang="en">
   <header class="smeta-header">
@@ -79,7 +79,7 @@ description: "s99Lab is an independent lab connecting research, social observati
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>04 / REFERENCE</span></div>
             <h3 id="smeta-card-reference">Reference guides</h3><p>Concept relationships, definitions, attribution and source-checking guidance.</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP.html">Concept map</a><a class="smeta-card-link" href="LEXICON.html">Lexicon &amp; terms</a></div>
+            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP.html">Concept map</a><a class="smeta-card-link" href="LEXICON.html">Lexicon &amp; terms</a><a class="smeta-card-link" href="#research-infrastructure">ORCID / OSF</a></div>
           </article>
         </div>
       </div>
@@ -143,6 +143,39 @@ description: "s99Lab is an independent lab connecting research, social observati
             </article>
           </div>
           <p class="smeta-map-caption">See the <a href="JXIV_PUBLICATIONS.html">Jxiv publication register</a> for bibliographic details and original sources.</p>
+        </section>
+        <section class="smeta-jxiv-section" id="research-infrastructure" aria-labelledby="smeta-infrastructure-title">
+          <div class="smeta-series-intro">
+            <span class="smeta-kicker">RESEARCH INFRASTRUCTURE</span>
+            <h3 id="smeta-infrastructure-title">Research publication and preservation</h3>
+            <p>Public sources for research materials, author identity and preservation records. Each platform serves a distinct role.</p>
+          </div>
+          <div class="smeta-jxiv-grid">
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">AUTHOR IDENTITY</span>
+              <h4>ORCID</h4>
+              <p>S. Meta · 0009-0007-0820-7160</p>
+              <div class="smeta-jxiv-links"><a href="https://orcid.org/0009-0007-0820-7160">Researcher profile ↗</a></div>
+            </article>
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">RESEARCH PRESERVATION</span>
+              <h4>OSF / Open Science Framework</h4>
+              <p>Preserved research series, supplementary materials and public concept notes.</p>
+              <div class="smeta-jxiv-links"><a href="https://osf.io/vqduj/">Retained-Demand ↗</a><a href="https://osf.io/7r8at/">Phase II Materials ↗</a><a href="https://osf.io/j29hk/">AAS ↗</a><a href="https://osf.io/5jcrk/">Public Concept Notes ↗</a></div>
+            </article>
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">PREPRINT PUBLICATION</span>
+              <h4>Jxiv</h4>
+              <p>Individual DOI-linked preprints; publication does not imply peer review.</p>
+              <div class="smeta-jxiv-links"><a href="JXIV_PUBLICATIONS.html">Publication register ↗</a></div>
+            </article>
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">SOURCE AND VERSION HISTORY</span>
+              <h4>GitHub</h4>
+              <p>Research source materials, public indexes and version history.</p>
+              <div class="smeta-jxiv-links"><a href="https://github.com/s99lab">Public repositories ↗</a></div>
+            </article>
+          </div>
         </section>
         <article class="smeta-cross">
           <div><span class="smeta-kicker">SHARED LENS / CROSS-CUTTING</span><h3>A common question</h3></div>

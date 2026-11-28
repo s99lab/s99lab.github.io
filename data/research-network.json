@@ -143,7 +143,11 @@
         "en": "https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND.html",
         "ja": "https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND_JA.html"
       },
-      "publication_context": "GitHub/OSF research series; not among the DOI-linked independent Jxiv preprints"
+      "publication_context": "GitHub/OSF research series; not among the DOI-linked independent Jxiv preprints",
+      "preservation_archive_ids": [
+        "retained_demand",
+        "retained_demand_phase_ii"
+      ]
     },
     {
       "id": "aas",
@@ -154,7 +158,10 @@
         "en": "https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html",
         "ja": "https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html"
       },
-      "publication_context": "GitHub/OSF research series; no published Jxiv AAS paper is claimed"
+      "publication_context": "GitHub/OSF research series; no published Jxiv AAS paper is claimed",
+      "preservation_archive_ids": [
+        "aas"
+      ]
     }
   ],
   "cross_cutting_concepts": [
@@ -352,5 +359,49 @@
     "SC candidate detection does not establish meaning, causality or the validity of AAS.",
     "Public documentation is not a source for private instructions, ongoing internal research state or non-public methods.",
     "SC Evidence Audit DOI 6999 uses 44 retrospective revision pairs; it does not validate prospective T0 detection or replace SC v0.1 DOI 6215."
-  ]
+  ],
+  "research_infrastructure": {
+    "author_identifier": {
+      "name": "S. Meta",
+      "scheme": "ORCID",
+      "url": "https://orcid.org/0009-0007-0820-7160"
+    },
+    "preservation_archives": [
+      {
+        "id": "retained_demand",
+        "name": "Retained-Demand Audit Series",
+        "url": "https://osf.io/vqduj/",
+        "doi": "https://doi.org/10.17605/OSF.IO/VQDUJ",
+        "role": "research preservation archive"
+      },
+      {
+        "id": "retained_demand_phase_ii",
+        "name": "Phase II Materials",
+        "url": "https://osf.io/7r8at/",
+        "doi": "https://doi.org/10.17605/OSF.IO/7R8AT",
+        "role": "research materials component",
+        "parent": "retained_demand"
+      },
+      {
+        "id": "aas",
+        "name": "AAS / Tri-Layer Architecture and Ambient Alignment Sync",
+        "url": "https://osf.io/j29hk/",
+        "doi": "https://doi.org/10.17605/OSF.IO/J29HK",
+        "role": "research preservation archive"
+      },
+      {
+        "id": "concept_notes",
+        "name": "S. Meta Research Archives — Public Concept Notes",
+        "url": "https://osf.io/5jcrk/",
+        "role": "supplementary public concept and orientation notes"
+      }
+    ],
+    "verification": "Links and DOI identifiers transcribed from existing public repository documentation; external record content and reciprocal links not independently verified on 2026-11-29.",
+    "roles": {
+      "github": "Public research source and version history",
+      "jxiv": "Individual DOI-linked preprints",
+      "osf": "Research preservation and materials; not additional Jxiv publications",
+      "orcid": "Individual author identity; not institutional affiliation or endorsement"
+    }
+  }
 }
