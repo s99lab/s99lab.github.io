@@ -4,7 +4,8 @@
   "scope": "Public sources and navigation only; not a private project handoff or a claim of validation",
   "publisher": {
     "name": "S. Meta",
-    "orcid": "https://orcid.org/0009-0007-0820-7160"
+    "orcid": "https://orcid.org/0009-0007-0820-7160",
+    "osf_profile": "https://osf.io/59m23/"
   },
   "portal": {
     "en": "https://s99lab.github.io/",
@@ -364,7 +365,8 @@
     "author_identifier": {
       "name": "S. Meta",
       "scheme": "ORCID",
-      "url": "https://orcid.org/0009-0007-0820-7160"
+      "url": "https://orcid.org/0009-0007-0820-7160",
+      "osf_profile": "https://osf.io/59m23/"
     },
     "preservation_archives": [
       {
@@ -396,7 +398,7 @@
         "role": "supplementary public concept and orientation notes"
       }
     ],
-    "verification": "Links and DOI identifiers transcribed from existing public repository documentation; external record content and reciprocal links not independently verified on 2026-11-29.",
+    "verification": "ORCID and OSF author-profile identifiers, ORCID authenticated identity in OSF, and seven Jxiv/OSF DOI entries in ORCID were checked against author-provided account screenshots on 2026-11-29. The author saved reciprocal profile links. Public unauthenticated display, individual outbound link targets after save, and DOI metadata containing ORCID remain independently unverified. OSF archive URLs are sourced from existing repository documentation.",
     "roles": {
       "github": "Public research source and version history",
       "jxiv": "Individual DOI-linked preprints",

@@ -98,7 +98,7 @@ As indexed on **2026-11-27**, the S. Meta essay directory covers 13 original art
 
 The public GitHub repositories do **not** disclose private prompts, scoring methods, room protocols, business templates, or internal implementation processes. Do not infer them from this portal.
 
-**Author/research identity:** [S. Meta on ORCID](https://orcid.org/0009-0007-0820-7160) · [Research portal](https://s99lab.github.io/) · [note](https://note.com/s99lab)
+**Author/research identity:** [S. Meta on ORCID](https://orcid.org/0009-0007-0820-7160) · [S. Meta on OSF](https://osf.io/59m23/) · [Research portal](https://s99lab.github.io/) · [note](https://note.com/s99lab)
 
 **Repository maintenance principle:** keep established public URLs stable, update the relevant source of truth rather than copying the same explanation into multiple guides, and distinguish explanatory metadata from source evidence.
 
