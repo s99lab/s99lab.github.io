@@ -698,3 +698,14 @@ Unless otherwise specified, materials should be treated as public research notes
 **Public Portal:** [https://s99lab.github.io/](https://s99lab.github.io/)  
 **GitHub Organization:** [https://github.com/s99lab](https://github.com/s99lab)  
 **Primary Role of This File:** AI-readable navigation, citation guidance, and misreading prevention.
+
+## Research publication and preservation infrastructure
+
+Research author S. Meta's identifier: [ORCID 0009-0007-0820-7160](https://orcid.org/0009-0007-0820-7160).
+
+- [Retained-Demand Audit Series](https://osf.io/vqduj/) · [DOI](https://doi.org/10.17605/OSF.IO/VQDUJ)
+- [Phase II Materials](https://osf.io/7r8at/) · [DOI](https://doi.org/10.17605/OSF.IO/7R8AT)
+- [AAS / Tri-Layer Architecture and Ambient Alignment Sync](https://osf.io/j29hk/) · [DOI](https://doi.org/10.17605/OSF.IO/J29HK)
+- [S. Meta Research Archives — Public Concept Notes](https://osf.io/5jcrk/)
+
+OSF provides preservation, supplementary materials and concept notes. Distinguish these from individual Jxiv preprints. Registration does not establish peer review or institutional endorsement.

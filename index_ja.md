@@ -7,7 +7,7 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
 ---
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://s99lab.github.io/#website","name":"s99Lab","url":"https://s99lab.github.io/","inLanguage":["en","ja"],"description":"Independent lab connecting research, social observation, development and practical application.","publisher":{"@id":"https://s99lab.github.io/#organization"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"s99Lab｜S. Meta Research Archives 日本語版","url":"https://s99lab.github.io/index_ja.html","inLanguage":"ja","description":"s99Labは研究・社会観測・技術開発・社会実装をつなぐ独立したラボです。S. Metaは個人の研究著者名、A_L_I_S_Eは構造分析メディアです。","creator":{"@type":"Person","name":"S. Meta","sameAs":["https://orcid.org/0009-0007-0820-7160","https://note.com/s99lab","https://x.com/s99Lab"],"@id":"https://orcid.org/0009-0007-0820-7160"},"hasPart":[{"@type":"WebPage","name":"MAIN｜アーカイブの目的","url":"https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS_JA.html"},{"@type":"CollectionPage","name":"Jxiv公開研究","url":"https://s99lab.github.io/JXIV_PUBLICATIONS_JA.html"},{"@type":"CollectionPage","name":"S. Meta note エッセイ","url":"https://s99lab.github.io/smeta-note-index.html"},{"@type":"CollectionPage","name":"A_L_I_S_E 構造分析","url":"https://s99lab.github.io/alise-article-index/"},{"@type":"WebPage","name":"REFERENCE｜概念マップ","url":"https://s99lab.github.io/CONCEPT_MAP_JA.html"},{"@type":"CollectionPage","name":"公開研究・エッセイの更新情報","url":"https://s99lab.github.io/updates.html"}],"keywords":"MAIN, RESEARCH, WRITING, REFERENCE","about":[{"@type":"Thing","name":"MAIN","description":"公開ネットワーク全体の目的・背景・入口・読書案内"},{"@type":"Thing","name":"RESEARCH","description":"Retained-DemandとAASの研究原本、および別個に公開されたJxiv原論文への案内"},{"@type":"Thing","name":"WRITING / NOTE","description":"S. Metaの研究背景・エッセイと独立したA_L_I_S_E構造分析記事。原文はnote"},{"@type":"Thing","name":"REFERENCE / OTHER","description":"概念マップ、用語集、AI向け引用・出典案内、著者情報。独立した研究原本ではない"}],"citation":["https://doi.org/10.51094/jxiv.4696","https://doi.org/10.51094/jxiv.6215","https://doi.org/10.51094/jxiv.6148","https://doi.org/10.51094/jxiv.6999"],"isPartOf":{"@id":"https://s99lab.github.io/#website"},"mentions":[{"@type":"CreativeWorkSeries","@id":"https://s99lab.github.io/alise-article-index/#publication","name":"A_L_I_S_E","url":"https://s99lab.github.io/alise-article-index/","sameAs":["https://note.com/alise_s99lab","https://x.com/alise_s99lab"]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"s99Lab｜S. Meta Research Archives 日本語版","url":"https://s99lab.github.io/index_ja.html","inLanguage":"ja","description":"s99Labは研究・社会観測・技術開発・社会実装をつなぐ独立したラボです。S. Metaは個人の研究著者名、A_L_I_S_Eは構造分析メディアです。","creator":{"@type":"Person","name":"S. Meta","sameAs":["https://orcid.org/0009-0007-0820-7160","https://note.com/s99lab","https://x.com/s99Lab"],"@id":"https://orcid.org/0009-0007-0820-7160"},"hasPart":[{"@type":"WebPage","name":"MAIN｜アーカイブの目的","url":"https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS_JA.html"},{"@type":"CollectionPage","name":"Jxiv公開研究","url":"https://s99lab.github.io/JXIV_PUBLICATIONS_JA.html"},{"@type":"CollectionPage","name":"S. Meta note エッセイ","url":"https://s99lab.github.io/smeta-note-index.html"},{"@type":"CollectionPage","name":"A_L_I_S_E 構造分析","url":"https://s99lab.github.io/alise-article-index/"},{"@type":"WebPage","name":"REFERENCE｜概念マップ","url":"https://s99lab.github.io/CONCEPT_MAP_JA.html"},{"@type":"CollectionPage","name":"公開研究・エッセイの更新情報","url":"https://s99lab.github.io/updates.html"}],"keywords":"MAIN, RESEARCH, WRITING, REFERENCE","about":[{"@type":"Thing","name":"MAIN","description":"公開ネットワーク全体の目的・背景・入口・読書案内"},{"@type":"Thing","name":"RESEARCH","description":"Retained-DemandとAASの研究原本、および別個に公開されたJxiv原論文への案内"},{"@type":"Thing","name":"WRITING / NOTE","description":"S. Metaの研究背景・エッセイと独立したA_L_I_S_E構造分析記事。原文はnote"},{"@type":"Thing","name":"REFERENCE / OTHER","description":"概念マップ、用語集、AI向け引用・出典案内、著者情報。独立した研究原本ではない"}],"citation":["https://doi.org/10.51094/jxiv.4696","https://doi.org/10.51094/jxiv.6215","https://doi.org/10.51094/jxiv.6148","https://doi.org/10.51094/jxiv.6999"],"isPartOf":{"@id":"https://s99lab.github.io/#website"},"mentions":[{"@type":"CreativeWorkSeries","@id":"https://s99lab.github.io/alise-article-index/#publication","name":"A_L_I_S_E","url":"https://s99lab.github.io/alise-article-index/","sameAs":["https://note.com/alise_s99lab","https://x.com/alise_s99lab"]},{"@type":"CreativeWork","name":"Retained-Demand Audit Series","url":"https://osf.io/vqduj/","identifier":"https://doi.org/10.17605/OSF.IO/VQDUJ","description":"research preservation archive"},{"@type":"CreativeWork","name":"Phase II Materials","url":"https://osf.io/7r8at/","identifier":"https://doi.org/10.17605/OSF.IO/7R8AT","description":"research materials component"},{"@type":"CreativeWork","name":"AAS / Tri-Layer Architecture and Ambient Alignment Sync","url":"https://osf.io/j29hk/","identifier":"https://doi.org/10.17605/OSF.IO/J29HK","description":"research preservation archive"},{"@type":"CreativeWork","name":"S. Meta Research Archives — Public Concept Notes","url":"https://osf.io/5jcrk/","description":"supplementary public concept and orientation notes"}]}</script>
 
 <div class="smeta-landing" lang="ja">
   <header class="smeta-header">
@@ -79,7 +79,7 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>04 / REFERENCE・その他</span></div>
             <h3 id="smeta-card-reference">参照・引用資料</h3><p>概念の関係、用語の定義、引用方法、出典を確認するための案内。</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP_JA.html">概念マップ</a><a class="smeta-card-link" href="LEXICON_JA.html">用語集</a></div>
+            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP_JA.html">概念マップ</a><a class="smeta-card-link" href="LEXICON_JA.html">用語集</a><a class="smeta-card-link" href="#research-infrastructure">ORCID / OSF・研究公開基盤</a></div>
           </article>
         </div>
       </div>
@@ -143,6 +143,39 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
             </article>
           </div>
           <p class="smeta-map-caption">公開研究の書誌情報・原文は<a href="JXIV_PUBLICATIONS_JA.html">Jxiv公開研究一覧</a>からも確認できます。</p>
+        </section>
+        <section class="smeta-jxiv-section" id="research-infrastructure" aria-labelledby="smeta-infrastructure-title">
+          <div class="smeta-series-intro">
+            <span class="smeta-kicker">RESEARCH INFRASTRUCTURE</span>
+            <h3 id="smeta-infrastructure-title">研究公開・保存基盤</h3>
+            <p>研究原資料、著者識別情報、保存記録を確認するための公開基盤です。各基盤は異なる役割を担います。</p>
+          </div>
+          <div class="smeta-jxiv-grid">
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">研究者識別</span>
+              <h4>ORCID</h4>
+              <p>S. Meta · 0009-0007-0820-7160</p>
+              <div class="smeta-jxiv-links"><a href="https://orcid.org/0009-0007-0820-7160">研究者プロフィール ↗</a></div>
+            </article>
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">研究資料・保存</span>
+              <h4>OSF / Open Science Framework</h4>
+              <p>研究シリーズの保存資料・補足資料・公開概念ノート。</p>
+              <div class="smeta-jxiv-links"><a href="https://osf.io/vqduj/">Retained-Demand ↗</a><a href="https://osf.io/7r8at/">Phase II Materials ↗</a><a href="https://osf.io/j29hk/">AAS ↗</a><a href="https://osf.io/5jcrk/">Public Concept Notes ↗</a></div>
+            </article>
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">プレプリント公開</span>
+              <h4>Jxiv</h4>
+              <p>個別のDOI付き公開研究。査読済みを意味するものではありません。</p>
+              <div class="smeta-jxiv-links"><a href="JXIV_PUBLICATIONS_JA.html">公開論文一覧 ↗</a></div>
+            </article>
+            <article class="smeta-jxiv-card">
+              <span class="smeta-jxiv-tag">研究原資料・版管理</span>
+              <h4>GitHub</h4>
+              <p>研究シリーズの原資料、公開索引、版履歴。</p>
+              <div class="smeta-jxiv-links"><a href="https://github.com/s99lab">公開リポジトリ ↗</a></div>
+            </article>
+          </div>
         </section>
         <article class="smeta-cross">
           <div><span class="smeta-kicker">SHARED LENS / 横断的視点</span><h3>共通する問い</h3></div>

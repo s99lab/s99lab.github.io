@@ -123,3 +123,14 @@ Jxivで公開された研究を参照するときは、**論文タイトル・�
 **ORCID：** [0009-0007-0820-7160](https://orcid.org/0009-0007-0820-7160)
 
 英語版は詳細な参照規則・用語・引用形式を多く含みます。この日本語版は、主要な構造と導線を対応させた読解ガイドです。
+
+## 研究公開・保存基盤
+
+研究著者 S. Meta の識別子: [ORCID 0009-0007-0820-7160](https://orcid.org/0009-0007-0820-7160).
+
+- [Retained-Demand Audit Series](https://osf.io/vqduj/) · [DOI](https://doi.org/10.17605/OSF.IO/VQDUJ)
+- [Phase II Materials](https://osf.io/7r8at/) · [DOI](https://doi.org/10.17605/OSF.IO/7R8AT)
+- [AAS / Tri-Layer Architecture and Ambient Alignment Sync](https://osf.io/j29hk/) · [DOI](https://doi.org/10.17605/OSF.IO/J29HK)
+- [S. Meta Research Archives — Public Concept Notes](https://osf.io/5jcrk/)
+
+OSFは研究保存・補足資料・概念ノートの参照先です。Jxivの個別プレプリントとは区別してください。登録は査読や所属機関による承認を意味しません。
