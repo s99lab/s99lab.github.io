@@ -30,8 +30,8 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
           <p class="smeta-lab-intro">s99Labは、研究・社会観測・技術開発・社会実装をつなぐ独立したラボです。</p>
           <p class="smeta-lead">個人の研究者 S. Metaによる研究・論文、A_L_I_S_Eによる構造分析を公開しています。</p>
           <div class="smeta-actions">
-            <a class="smeta-btn" href="#research-map">研究成果の全体像を見る <span aria-hidden="true">&nbsp;↘</span></a>
-            <a class="smeta-btn smeta-btn-alt" href="JXIV_PUBLICATIONS_JA.html">Jxiv公開論文 <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="smeta-btn" href="#research-map">研究成果の全体像を見る <span aria-hidden="true">&nbsp;↓</span></a>
+            <a class="smeta-btn smeta-btn-alt" href="JXIV_PUBLICATIONS_JA.html">Jxiv公開論文 <span aria-hidden="true">&nbsp;→</span></a>
           </div>
         </div>
         <aside class="smeta-snapshot" aria-label="THE ARCHIVE">
@@ -62,24 +62,24 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
         <div class="smeta-section-heading"><div><span class="smeta-kicker">PUBLIC INFORMATION MAP</span><h2 id="smeta-work-title">公開情報の4つの分類</h2></div><p class="smeta-section-desc">分類は「何を読むか」、リポジトリは「どこに保管・管理するか」を示します。</p></div>
         <div class="smeta-cards">
           <article class="smeta-card smeta-card-feature">
-            <div class="smeta-card-meta"><span>01 / MAIN・メイン</span></div>
+            <div class="smeta-card-meta"><span>01 / MAIN</span></div>
             <h3 id="smeta-card-main">全体の入口</h3><p>この研究トップが人間向けの総合入口です。研究の背景と、AI向けの簡潔な案内を分けて提供します。</p>
             <div class="smeta-card-links"><a class="smeta-card-link" href="WHY_THIS_ARCHIVE_EXISTS_JA.html">なぜ公開するのか</a><a class="smeta-card-link" href="RESTART_HERE_JA.html">AI・再読込ガイド</a></div>
           </article>
           <article class="smeta-card">
-            <div class="smeta-card-meta"><span>02 / RESEARCH・研究系</span></div>
+            <div class="smeta-card-meta"><span>02 / RESEARCH</span></div>
             <h3 id="smeta-card-research">研究・論文</h3><p>2つの研究シリーズの原本と、別個にJxiv公開された4件の研究。</p>
             <div class="smeta-card-links"><a class="smeta-card-link" href="#research-map">研究成果の全体像</a><a class="smeta-card-link" href="RESEARCH_ARCHIVE_DETAILS_JA.html">研究資料の詳細</a></div>
           </article>
           <article class="smeta-card">
-            <div class="smeta-card-meta"><span>03 / WRITING・note系</span></div>
+            <div class="smeta-card-meta"><span>03 / WRITING</span></div>
             <h3 id="smeta-card-writing">エッセイ・構造分析</h3><p>目的の異なる2つのnote。GitHubは記事索引、本文の正本はnoteにあります。</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="smeta-note-index.html">S. Meta note（13件）</a><a class="smeta-card-link" href="https://s99lab.github.io/alise-article-index/">A_L_I_S_E（53件）</a><div>S. Meta：<a class="smeta-card-link" href="https://note.com/s99lab">note</a> · <a class="smeta-card-link" href="https://x.com/s99Lab">X</a></div><div>A_L_I_S_E：<a class="smeta-card-link" href="https://note.com/alise_s99lab">note</a> · <a class="smeta-card-link" href="https://x.com/alise_s99lab">X</a></div></div>
+            <div class="smeta-card-links"><div class="smeta-writing-group"><a class="smeta-card-link" href="smeta-note-index.html">S. Meta｜エッセイ索引</a><div class="smeta-writing-sources"><a class="smeta-card-link" href="https://note.com/s99lab" aria-label="S. Meta note原文">note原文</a><span aria-hidden="true"> · </span><a class="smeta-card-link" href="https://x.com/s99Lab" aria-label="S. Meta X公式アカウント">X</a></div></div><div class="smeta-writing-group"><a class="smeta-card-link" href="https://s99lab.github.io/alise-article-index/">A_L_I_S_E｜構造分析索引</a><div class="smeta-writing-sources"><a class="smeta-card-link" href="https://note.com/alise_s99lab" aria-label="A_L_I_S_E note原文">note原文</a><span aria-hidden="true"> · </span><a class="smeta-card-link" href="https://x.com/alise_s99lab" aria-label="A_L_I_S_E X公式アカウント">X</a></div></div></div>
           </article>
           <article class="smeta-card">
-            <div class="smeta-card-meta"><span>04 / REFERENCE・その他</span></div>
+            <div class="smeta-card-meta"><span>04 / REFERENCE</span></div>
             <h3 id="smeta-card-reference">参照・引用資料</h3><p>概念の関係、用語の定義、引用方法、出典を確認するための案内。</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP_JA.html">概念マップ</a><a class="smeta-card-link" href="LEXICON_JA.html">用語集</a><a class="smeta-card-link" href="#research-infrastructure">ORCID / OSF・研究公開基盤</a></div>
+            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP_JA.html">概念マップ</a><a class="smeta-card-link" href="LEXICON_JA.html">用語集</a><a class="smeta-card-link" href="#research-infrastructure">研究公開・保存基盤（ORCID / OSF）</a></div>
           </article>
         </div>
       </div>
@@ -155,19 +155,19 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
               <span class="smeta-jxiv-tag">研究者識別</span>
               <h4>ORCID</h4>
               <p>S. Meta · 0009-0007-0820-7160</p>
-              <div class="smeta-jxiv-links"><a href="https://orcid.org/0009-0007-0820-7160">研究者プロフィール ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="https://orcid.org/0009-0007-0820-7160">ORCIDプロフィール ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">研究資料・保存</span>
               <h4>OSF / Open Science Framework</h4>
               <p>研究シリーズの保存資料・補足資料・公開概念ノート。</p>
-              <div class="smeta-jxiv-links"><a href="https://osf.io/59m23/">研究者プロフィール ↗</a><a href="https://osf.io/vqduj/">Retained-Demand ↗</a><a href="https://osf.io/7r8at/">Phase II Materials ↗</a><a href="https://osf.io/j29hk/">AAS ↗</a><a href="https://osf.io/5jcrk/">Public Concept Notes ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="https://osf.io/59m23/">OSF研究者プロフィール ↗</a><a href="https://osf.io/vqduj/">Retained-Demand ↗</a><a href="https://osf.io/7r8at/">Phase II Materials ↗</a><a href="https://osf.io/j29hk/">AAS ↗</a><a href="https://osf.io/5jcrk/">Public Concept Notes ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">プレプリント公開</span>
               <h4>Jxiv</h4>
               <p>個別のDOI付き公開研究。査読済みを意味するものではありません。</p>
-              <div class="smeta-jxiv-links"><a href="JXIV_PUBLICATIONS_JA.html">公開論文一覧 ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="JXIV_PUBLICATIONS_JA.html">公開論文一覧 →</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">研究原資料・版管理</span>
@@ -187,10 +187,10 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
       <div class="smeta-container smeta-bottom-inner">
         <p>どこから読むか迷ったら、関心に近い問いから。</p>
         <nav class="smeta-bottom-links" aria-label="読書の入口">
-          <a href="WHY_THIS_ARCHIVE_EXISTS_JA.html">研究の出発点 ↗</a>
-          <a href="AAS_FORMATION_NOTE_JA.html">人間とAIの協働 ↗</a>
-          <a href="JXIV_PUBLICATIONS_JA.html">公開原論文 ↗</a>
-          <a href="smeta-note-index.html">研究者のエッセイ ↗</a>
+          <a href="WHY_THIS_ARCHIVE_EXISTS_JA.html">研究の出発点 →</a>
+          <a href="AAS_FORMATION_NOTE_JA.html">人間とAIの協働 →</a>
+          <a href="JXIV_PUBLICATIONS_JA.html">公開原論文 →</a>
+          <a href="smeta-note-index.html">研究者のエッセイ →</a>
         </nav>
       </div>
     </section>

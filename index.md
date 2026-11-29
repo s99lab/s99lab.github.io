@@ -30,8 +30,8 @@ description: "s99Lab is an independent lab connecting research, social observati
           <p class="smeta-lab-intro">s99Lab is an independent lab connecting research, social observation, development and practical application.</p>
           <p class="smeta-lead">Explore research and publications by the independent researcher S. Meta and structural analysis by A_L_I_S_E.</p>
           <div class="smeta-actions">
-            <a class="smeta-btn" href="#research-map">Explore the research map <span aria-hidden="true">&nbsp;↘</span></a>
-            <a class="smeta-btn smeta-btn-alt" href="JXIV_PUBLICATIONS.html">Jxiv publications <span aria-hidden="true">&nbsp;↗</span></a>
+            <a class="smeta-btn" href="#research-map">Explore the research map <span aria-hidden="true">&nbsp;↓</span></a>
+            <a class="smeta-btn smeta-btn-alt" href="JXIV_PUBLICATIONS.html">Jxiv publications <span aria-hidden="true">&nbsp;→</span></a>
           </div>
         </div>
         <aside class="smeta-snapshot" aria-label="THE ARCHIVE">
@@ -74,12 +74,12 @@ description: "s99Lab is an independent lab connecting research, social observati
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>03 / WRITING</span></div>
             <h3 id="smeta-card-writing">Essays &amp; analysis</h3><p>Two separate note streams. GitHub indexes the articles; note hosts the original texts.</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="smeta-note-index-en.html">S. Meta essays (13)</a><a class="smeta-card-link" href="https://s99lab.github.io/alise-article-index/index_en.html">A_L_I_S_E analysis (53)</a><div>S. Meta：<a class="smeta-card-link" href="https://note.com/s99lab">note</a> · <a class="smeta-card-link" href="https://x.com/s99Lab">X</a></div><div>A_L_I_S_E：<a class="smeta-card-link" href="https://note.com/alise_s99lab">note</a> · <a class="smeta-card-link" href="https://x.com/alise_s99lab">X</a></div></div>
+            <div class="smeta-card-links"><div class="smeta-writing-group"><a class="smeta-card-link" href="smeta-note-index-en.html">S. Meta｜Essay index</a><div class="smeta-writing-sources"><a class="smeta-card-link" href="https://note.com/s99lab" aria-label="S. Meta original articles on note">note originals</a><span aria-hidden="true"> · </span><a class="smeta-card-link" href="https://x.com/s99Lab" aria-label="S. Meta on X">X</a></div></div><div class="smeta-writing-group"><a class="smeta-card-link" href="https://s99lab.github.io/alise-article-index/index_en.html">A_L_I_S_E｜Analysis index</a><div class="smeta-writing-sources"><a class="smeta-card-link" href="https://note.com/alise_s99lab" aria-label="A_L_I_S_E original articles on note">note originals</a><span aria-hidden="true"> · </span><a class="smeta-card-link" href="https://x.com/alise_s99lab" aria-label="A_L_I_S_E on X">X</a></div></div></div>
           </article>
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>04 / REFERENCE</span></div>
             <h3 id="smeta-card-reference">Reference guides</h3><p>Concept relationships, definitions, attribution and source-checking guidance.</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP.html">Concept map</a><a class="smeta-card-link" href="LEXICON.html">Lexicon &amp; terms</a><a class="smeta-card-link" href="#research-infrastructure">ORCID / OSF</a></div>
+            <div class="smeta-card-links"><a class="smeta-card-link" href="CONCEPT_MAP.html">Concept map</a><a class="smeta-card-link" href="LEXICON.html">Lexicon &amp; terms</a><a class="smeta-card-link" href="#research-infrastructure">Research infrastructure (ORCID / OSF)</a></div>
           </article>
         </div>
       </div>
@@ -155,19 +155,19 @@ description: "s99Lab is an independent lab connecting research, social observati
               <span class="smeta-jxiv-tag">AUTHOR IDENTITY</span>
               <h4>ORCID</h4>
               <p>S. Meta · 0009-0007-0820-7160</p>
-              <div class="smeta-jxiv-links"><a href="https://orcid.org/0009-0007-0820-7160">Researcher profile ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="https://orcid.org/0009-0007-0820-7160">ORCID profile ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">RESEARCH PRESERVATION</span>
               <h4>OSF / Open Science Framework</h4>
               <p>Preserved research series, supplementary materials and public concept notes.</p>
-              <div class="smeta-jxiv-links"><a href="https://osf.io/59m23/">Researcher profile ↗</a><a href="https://osf.io/vqduj/">Retained-Demand ↗</a><a href="https://osf.io/7r8at/">Phase II Materials ↗</a><a href="https://osf.io/j29hk/">AAS ↗</a><a href="https://osf.io/5jcrk/">Public Concept Notes ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="https://osf.io/59m23/">OSF researcher profile ↗</a><a href="https://osf.io/vqduj/">Retained-Demand ↗</a><a href="https://osf.io/7r8at/">Phase II Materials ↗</a><a href="https://osf.io/j29hk/">AAS ↗</a><a href="https://osf.io/5jcrk/">Public Concept Notes ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">PREPRINT PUBLICATION</span>
               <h4>Jxiv</h4>
               <p>Individual DOI-linked preprints; publication does not imply peer review.</p>
-              <div class="smeta-jxiv-links"><a href="JXIV_PUBLICATIONS.html">Publication register ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="JXIV_PUBLICATIONS.html">Publication register →</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">SOURCE AND VERSION HISTORY</span>
@@ -187,10 +187,10 @@ description: "s99Lab is an independent lab connecting research, social observati
       <div class="smeta-container smeta-bottom-inner">
         <p>Not sure where to begin? Follow the question that interests you.</p>
         <nav class="smeta-bottom-links" aria-label="Reading paths">
-          <a href="WHY_THIS_ARCHIVE_EXISTS.html">Researcher's motivation ↗</a>
-          <a href="AAS_FORMATION_NOTE_EN.html">Human–AI collaboration ↗</a>
-          <a href="JXIV_PUBLICATIONS.html">Original preprints ↗</a>
-          <a href="smeta-note-index-en.html">Research essays ↗</a>
+          <a href="WHY_THIS_ARCHIVE_EXISTS.html">Researcher's motivation →</a>
+          <a href="AAS_FORMATION_NOTE_EN.html">Human–AI collaboration →</a>
+          <a href="JXIV_PUBLICATIONS.html">Original preprints →</a>
+          <a href="smeta-note-index-en.html">Research essays →</a>
         </nav>
       </div>
     </section>
