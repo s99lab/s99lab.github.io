@@ -38,7 +38,7 @@
     {
       "id": "main",
       "label_en": "MAIN",
-      "label_ja": "メイン",
+      "label_ja": "総合入口",
       "purpose_en": "Network-wide purpose, author context, navigation and first-read guides",
       "purpose_ja": "公開ネットワーク全体の目的・背景・入口・読書案内",
       "entry": {
@@ -52,7 +52,7 @@
     {
       "id": "research",
       "label_en": "RESEARCH",
-      "label_ja": "研究系",
+      "label_ja": "研究・論文",
       "purpose_en": "Retained-Demand and AAS full research series, plus separate DOI-linked Jxiv published methods and concepts",
       "purpose_ja": "Retained-DemandとAASの研究原本、および別個に公開されたJxiv原論文への案内",
       "entry": {
@@ -67,8 +67,8 @@
     },
     {
       "id": "writing",
-      "label_en": "WRITING / NOTE",
-      "label_ja": "文章・note系",
+      "label_en": "WRITING",
+      "label_ja": "エッセイ・構造分析",
       "purpose_en": "S. Meta research essays and separate A_L_I_S_E structural-analysis articles; original full texts on note",
       "purpose_ja": "S. Metaの研究背景・エッセイと独立したA_L_I_S_E構造分析記事。原文はnote",
       "entry": {
@@ -87,10 +87,10 @@
     },
     {
       "id": "reference",
-      "label_en": "REFERENCE / OTHER",
-      "label_ja": "参照資料・その他",
-      "purpose_en": "Concept map, lexicon, AI citation guidance, source-navigation and identity references; not separate research results",
-      "purpose_ja": "概念マップ、用語集、AI向け引用・出典案内、著者情報。独立した研究原本ではない",
+      "label_en": "REFERENCE",
+      "label_ja": "参照・引用資料",
+      "purpose_en": "Concept map, lexicon, citation guidance, author identity and preservation references; not separate research results",
+      "purpose_ja": "概念マップ、用語集、引用案内、著者識別・研究保存基盤への参照。独立した研究原本ではない",
       "entry": {
         "en": "https://s99lab.github.io/CONCEPT_MAP.html",
         "ja": "https://s99lab.github.io/CONCEPT_MAP_JA.html"

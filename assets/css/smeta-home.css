@@ -55,7 +55,12 @@
 .smeta-landing .smeta-card-links{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:auto;padding-top:18px}
 .smeta-landing .smeta-card-links .smeta-card-link{margin-top:0;padding-top:0;line-height:1.5}
 .smeta-landing .smeta-card-link{margin-top:auto;padding-top:18px;font-size:12px;font-weight:800;color:#23716d!important}
-.smeta-landing .smeta-card-link::after{content:" ↗"}
+.smeta-landing .smeta-card-link::after{content:" →"}
+.smeta-landing .smeta-card-link[href^="http"]::after{content:" ↗"}
+.smeta-landing .smeta-card-link[href^="https://s99lab.github.io/"]::after{content:" →"}
+.smeta-landing .smeta-writing-group{display:flex;flex-direction:column;gap:3px;max-width:100%}
+.smeta-landing .smeta-writing-sources{font-size:12px;line-height:1.5}
+.smeta-landing .smeta-writing-sources .smeta-card-link{font-weight:650}
 .smeta-landing .smeta-card-feature .smeta-card-link{color:#e7f7f2!important}
 .smeta-landing .smeta-card-link:hover{text-decoration:underline;text-underline-offset:4px}
 .smeta-landing .smeta-map-band{border-block:1px solid #dde5df;background:#ecf1ed}

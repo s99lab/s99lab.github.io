@@ -38,7 +38,7 @@ SC and EAA are **distinct published methods** with related questions; they are n
 
 ## Writing and public analysis
 
-- [S. Meta essays (12 verified index entries)](smeta-note-index-en.html) — motivations and reflections behind the research. The article originals are on note in Japanese.
+- [S. Meta essay index](smeta-note-index-en.html) — motivations and reflections behind the research. The article originals are on note in Japanese.
 - [A_L_I_S_E (50 verified index entries)](https://s99lab.github.io/alise-article-index/index_en.html) — a separate structural-analysis publication. Original article texts are on note in Japanese.
 
 An index is a navigation aid, not the full article. English reading titles are editorial subtitles rather than complete article translations.

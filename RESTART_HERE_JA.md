@@ -15,7 +15,7 @@ reading_category: MAIN
 
 **なぜこの公開アーカイブがあるのか：** 結論だけでなく、そこに至る判断や証拠、前提の変化を、人間や将来のAIがあとから確かめ直せるようにするためです。詳しくは[研究を公開する理由](WHY_THIS_ARCHIVE_EXISTS_JA.html)をご覧ください。
 
-**公開情報の4分類：** **MAIN（メイン）**＝全体の入口と読書案内、**RESEARCH（研究系）**＝Retained-Demand・AASの原資料とJxivの独立原論文、**WRITING（note系）**＝S. MetaのエッセイとA_L_I_S_Eの構造分析（本文はnote）、**REFERENCE（その他）**＝概念マップ・用語・引用案内。これは**情報の分類**であり、リポジトリ数と一対一対応するものではありません。[機械可読の対応表](data/research-network.json)も参照できます。
+**公開情報の4分類：** **MAIN（総合入口）**＝全体の入口と読書案内、**RESEARCH（研究・論文）**＝Retained-Demand・AASの原資料とJxivの独立原論文、**WRITING（エッセイ・構造分析）**＝S. MetaのエッセイとA_L_I_S_Eの構造分析（本文はnote）、**REFERENCE（参照・引用資料）**＝概念マップ・用語・引用案内。これは**情報の分類**であり、リポジトリ数と一対一対応するものではありません。[機械可読の対応表](data/research-network.json)も参照できます。
 
 ## まず3つを確認
 
@@ -38,7 +38,7 @@ SCとEAAはAASと問題領域が近い**別個の公開方法**です。AASがJx
 
 ## エッセイ・構造分析の入口
 
-- [S. Meta note（12記事の公開索引）](smeta-note-index.html) — 研究の背景や問いを綴るエッセイ。原文はnote。
+- [S. Meta note公開索引](smeta-note-index.html) — 研究の背景や問いを綴るエッセイ。原文はnote。
 - [A_L_I_S_E（50記事の公開索引）](https://s99lab.github.io/alise-article-index/) — 社会・経済・技術などの構造分析。原文はnote。
 
 記事索引は記事本文ではありません。英語索引の補助タイトルも記事本文の正式英訳ではありません。
