@@ -4,14 +4,14 @@
   "noteProfile": "https://note.com/s99lab",
   "researchPortal": "https://s99lab.github.io/",
   "status": "verified-link-subset-not-exhaustive",
-  "lastUpdated": "2026-11-27",
+  "lastUpdated": "2026-12-02",
   "editorialPurpose": "Explain public research in accessible language and write about the questions and motivations behind it. Essays are not substitutes for research originals.",
   "canonicalContent": "Original note articles",
   "policy": {
     "linksOnly": true,
     "fullTextCopied": false
   },
-  "count": 13,
+  "count": 14,
   "articles": [
     {
       "id": "future-scope",
@@ -45,6 +45,15 @@
       "title": "ポスト知識社会 ―― Post-Knowledge Society｜序章・個人的な体験",
       "url": "https://note.com/s99lab/n/n3e9a355b1a20",
       "datePublished": "2026-11-27",
+      "category": "series",
+      "collection": "ポスト知識社会 ―― Post-Knowledge Society",
+      "verification": "author_provided_publication_date_and_shared_url; title from author-approved publication manuscript; independent note page fetch pending"
+    },
+    {
+      "id": "post-knowledge-chapter-1",
+      "title": "ポスト知識社会 ―― Post-Knowledge Society｜第1章・富を生むものは何だったのか",
+      "url": "https://note.com/s99lab/n/n678835f5feb9",
+      "datePublished": "2026-12-02",
       "category": "series",
       "collection": "ポスト知識社会 ―― Post-Knowledge Society",
       "verification": "author_provided_publication_date_and_shared_url; title from author-approved publication manuscript; independent note page fetch pending"
@@ -151,7 +160,8 @@
       "category": "series",
       "sortOrder": "narrative chapter order",
       "articleIds": [
-        "post-knowledge-prologue"
+        "post-knowledge-prologue",
+        "post-knowledge-chapter-1"
       ]
     },
     {
