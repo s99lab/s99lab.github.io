@@ -1,6 +1,6 @@
 # s99Lab | S. Meta Research Archives — Repository Guide
 
-s99Lab is the independent activity connecting S. Meta research, A_L_I_S_E social observation, development and practical application. This repository is the source for the public [S. Meta Research Archives](https://s99lab.github.io/). It is a **navigation and source-reference hub**, not a replacement for the original research or a private project handoff.
+s99Lab is the independent activity connecting S. Meta research, A_L_I_S_E social observation, development and practical application. This repository is the source for the public [s99Lab official research portal](https://s99lab.github.io/), which hosts S. Meta Research Archives. It is a **navigation and source-reference hub**, not a replacement for the original research or a private project handoff.
 
 **Japanese portal:** [日本語トップ](https://s99lab.github.io/index_ja.html) · **English portal:** [Research home](https://s99lab.github.io/)
 
@@ -8,7 +8,7 @@ s99Lab is the independent activity connecting S. Meta research, A_L_I_S_E social
 
 ## Names and attribution
 
-**s99Lab** is the public activity and development brand, not a replacement for a personal research author or a claim of institutional affiliation. **S. Meta** is the individual research author (retain the original author name, ORCID and citation). **S. Meta Research Archives** identifies the research archive. **A_L_I_S_E** identifies the distinct structural-analysis publication. **Designed by s99Lab** identifies design/development work where appropriate; it is not a research byline.
+**s99Lab** (case-sensitive brand styling, lowercase s) is the public activity and development brand, not a replacement for a personal research author or a claim of institutional affiliation. **S. Meta** is the individual research author (retain the original author name, ORCID and citation). **S. Meta Research Archives** identifies the research archive. **A_L_I_S_E** identifies the distinct structural-analysis publication. **Designed by s99Lab** identifies design/development work where appropriate; it is not a research byline.
 
 ## Public profiles
 

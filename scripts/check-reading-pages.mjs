@@ -19,6 +19,8 @@ for(const file of sources){
  const html=fs.readFileSync(dir+'/'+name,'utf8');
  assert(html.includes('<html lang="'+lang+'">'),file+' rendered lang');
  assert(html.includes('class="reading-brand"'),file+' brand header');
+ assert(html.includes('<meta property="og:site_name" content="s99Lab">'),file+' site name');
+ assert(html.includes('href="/assets/images/s99lab-logo.png"'),file+' brand icon');
  assert(html.includes('class="reading-article"'),file+' content shell');
  assert(html.includes('href="'+canonical+'"'),file+' canonical');
  assert(html.includes('href="/assets/css/smeta-article.css"'),file+' CSS');
@@ -34,5 +36,21 @@ for(const file of sources){
 }
 assert(fs.existsSync(dir+'/assets/css/smeta-article.css'),'CSS output missing');
 for(const name of ['index.html','index_ja.html']){const html=fs.readFileSync(dir+'/'+name,'utf8');assert(html.includes('class="s99lab-home"'),name+' home shell');assert(!html.includes('class="reading-article"'),name+' unintended article layout');}
+// Guard the public brand independently from individual author identity.
+const manifest=JSON.parse(fs.readFileSync('data/research-network.json','utf8'));
+for(const [name,lang] of [['index.html','en'],['index_ja.html','ja']]){
+ const html=fs.readFileSync(dir+'/'+name,'utf8');
+ const schema=[...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1]));
+ const ws=schema.filter(x=>x['@type']==='WebSite'), org=schema.filter(x=>x['@type']==='Organization'), page=schema.filter(x=>x['@type']==='CollectionPage');
+ assert.equal(ws.length,1,name+' one WebSite');assert.equal(org.length,1,name+' one Organization');assert.equal(page.length,1,name+' one CollectionPage');
+ assert.equal(ws[0].name,'s99Lab');assert.equal(org[0].name,'s99Lab');assert.equal(ws[0].url,root);assert.equal(org[0].url,root);assert.equal(ws[0].publisher['@id'],org[0]['@id']);
+ assert.equal(page[0].creator.name,'S. Meta');assert.equal(page[0].creator['@id'],'https://orcid.org/0009-0007-0820-7160');
+ assert.equal(manifest.portal.site_name,'s99Lab');assert.equal(page[0].name,manifest.portal.site_titles[lang]);
+ assert(html.includes('<title>'+manifest.portal.site_titles[lang]+'</title>'),name+' brand title');
+ assert(html.includes('<meta property="og:site_name" content="s99Lab">'),name+' brand metadata');
+ assert.equal(org[0].logo.url,root+'assets/images/s99lab-logo.png');
+ assert(fs.existsSync(dir+'/assets/images/s99lab-logo.png'),name+' logo file');
+ assert.equal(manifest.portal.identity_roles.research_author,'S. Meta');
+}
 for(const name of ['START_HERE.html','START_HERE_JA.html']){const html=fs.readFileSync(dir+'/'+name,'utf8');assert(/http-equiv=["']refresh["']/i.test(html),name+' redirect missing');}
 console.log('Jekyll rendered reading pages: '+sources.length+'; home/redirect isolation PASS'+(base?'; original Markdown bodies identical PASS':''));
