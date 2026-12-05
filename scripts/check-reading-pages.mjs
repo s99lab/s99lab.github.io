@@ -20,7 +20,7 @@ for(const file of sources){
  assert(html.includes('<html lang="'+lang+'">'),file+' rendered lang');
  assert(html.includes('class="reading-brand"'),file+' brand header');
  assert(html.includes('<meta property="og:site_name" content="s99Lab">'),file+' site name');
- assert(html.includes('href="/assets/images/s99lab-logo.png"'),file+' brand icon');
+ assert(html.includes('sizes="96x96" href="/assets/images/s99lab-favicon.png"'),file+' brand icon');
  assert(html.includes('class="reading-article"'),file+' content shell');
  assert(html.includes('href="'+canonical+'"'),file+' canonical');
  assert(html.includes('href="/assets/css/smeta-article.css"'),file+' CSS');
@@ -50,6 +50,9 @@ for(const [name,lang] of [['index.html','en'],['index_ja.html','ja']]){
  assert(html.includes('<meta property="og:site_name" content="s99Lab">'),name+' brand metadata');
  assert.equal(org[0].logo.url,root+'assets/images/s99lab-logo.png');
  assert(fs.existsSync(dir+'/assets/images/s99lab-logo.png'),name+' logo file');
+ assert(html.includes('sizes="96x96" href="/assets/images/s99lab-favicon.png"'),name+' favicon');
+ const icon=fs.readFileSync(dir+'/assets/images/s99lab-favicon.png');
+ assert.equal(icon.readUInt32BE(16),96,name+' favicon width');assert.equal(icon.readUInt32BE(20),96,name+' favicon height');
  assert.equal(manifest.portal.identity_roles.research_author,'S. Meta');
 }
 for(const name of ['START_HERE.html','START_HERE_JA.html']){const html=fs.readFileSync(dir+'/'+name,'utf8');assert(/http-equiv=["']refresh["']/i.test(html),name+' redirect missing');}
