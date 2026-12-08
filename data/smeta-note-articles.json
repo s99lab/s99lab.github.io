@@ -4,14 +4,14 @@
   "noteProfile": "https://note.com/s99lab",
   "researchPortal": "https://s99lab.github.io/",
   "status": "verified-link-subset-not-exhaustive",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-08",
   "editorialPurpose": "Explain public research in accessible language and write about the questions and motivations behind it. Essays are not substitutes for research originals.",
   "canonicalContent": "Original note articles",
   "policy": {
     "linksOnly": true,
     "fullTextCopied": false
   },
-  "count": 15,
+  "count": 16,
   "articles": [
     {
       "id": "future-scope",
@@ -66,6 +66,15 @@
       "category": "series",
       "collection": "ポスト知識社会 ―― Post-Knowledge Society",
       "verification": "author_shared_url; title from final publication manuscript; publication date inferred from author share date; independent note page fetch pending"
+    },
+    {
+      "id": "post-knowledge-chapter-3",
+      "title": "ポスト知識社会 ―― Post-Knowledge Society 第3章｜知能のインフラ化",
+      "url": "https://note.com/s99lab/n/n34e4dba4eb79",
+      "datePublished": "2026-12-08",
+      "category": "series",
+      "collection": "ポスト知識社会 ―― Post-Knowledge Society",
+      "verification": "author_shared_url; title from final writing-room record; publication date inferred from author share and publication report date; independent note page fetch pending"
     },
     {
       "id": "intro",
@@ -171,7 +180,8 @@
       "articleIds": [
         "post-knowledge-prologue",
         "post-knowledge-chapter-1",
-        "post-knowledge-chapter-2"
+        "post-knowledge-chapter-2",
+        "post-knowledge-chapter-3"
       ]
     },
     {
