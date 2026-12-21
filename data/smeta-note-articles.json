@@ -4,14 +4,14 @@
   "noteProfile": "https://note.com/s99lab",
   "researchPortal": "https://s99lab.github.io/",
   "status": "verified-link-subset-not-exhaustive",
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-21",
   "editorialPurpose": "Explain public research in accessible language and write about the questions and motivations behind it. Essays are not substitutes for research originals.",
   "canonicalContent": "Original note articles",
   "policy": {
     "linksOnly": true,
     "fullTextCopied": false
   },
-  "count": 17,
+  "count": 18,
   "articles": [
     {
       "id": "future-scope",
@@ -84,6 +84,15 @@
       "category": "series",
       "collection": "ポスト知識社会 ―― Post-Knowledge Society",
       "verification": "author_shared_latest_post_url; chapter title from writing plan and recent writing-room context; exact published title and date inferred, independent note page fetch pending; author reported removal of English subtitle on 2026-12-12; exact punctuation not independently verified"
+    },
+    {
+      "id": "post-knowledge-chapter-5",
+      "title": "ポスト知識社会 ―― 第5章｜希少性はどこへ移動するのか",
+      "url": "https://note.com/s99lab/n/n0a9ce3f38e03",
+      "datePublished": "2026-12-21",
+      "category": "series",
+      "collection": "ポスト知識社会 ―― Post-Knowledge Society",
+      "verification": "note_page"
     },
     {
       "id": "intro",
@@ -191,7 +200,8 @@
         "post-knowledge-chapter-1",
         "post-knowledge-chapter-2",
         "post-knowledge-chapter-3",
-        "post-knowledge-chapter-4"
+        "post-knowledge-chapter-4",
+        "post-knowledge-chapter-5"
       ]
     },
     {
