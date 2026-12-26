@@ -4,14 +4,14 @@
   "noteProfile": "https://note.com/s99lab",
   "researchPortal": "https://s99lab.github.io/",
   "status": "verified-link-subset-not-exhaustive",
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-26",
   "editorialPurpose": "Explain public research in accessible language and write about the questions and motivations behind it. Essays are not substitutes for research originals.",
   "canonicalContent": "Original note articles",
   "policy": {
     "linksOnly": true,
     "fullTextCopied": false
   },
-  "count": 18,
+  "count": 19,
   "articles": [
     {
       "id": "future-scope",
@@ -90,6 +90,15 @@
       "title": "ポスト知識社会 ―― 第5章｜希少性はどこへ移動するのか",
       "url": "https://note.com/s99lab/n/n0a9ce3f38e03",
       "datePublished": "2026-12-21",
+      "category": "series",
+      "collection": "ポスト知識社会 ―― Post-Knowledge Society",
+      "verification": "note_page"
+    },
+    {
+      "id": "post-knowledge-chapter-6",
+      "title": "ポスト知識社会 ―― 第6章｜能力の民主化と富の集中",
+      "url": "https://note.com/s99lab/n/nd03e4068930b",
+      "datePublished": "2026-12-26",
       "category": "series",
       "collection": "ポスト知識社会 ―― Post-Knowledge Society",
       "verification": "note_page"
@@ -201,7 +210,8 @@
         "post-knowledge-chapter-2",
         "post-knowledge-chapter-3",
         "post-knowledge-chapter-4",
-        "post-knowledge-chapter-5"
+        "post-knowledge-chapter-5",
+        "post-knowledge-chapter-6"
       ]
     },
     {
