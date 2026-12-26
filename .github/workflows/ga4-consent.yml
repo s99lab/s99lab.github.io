@@ -1,0 +1,37 @@
+name: GA4 consent contract
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  consent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate consent manager syntax and deployment scope
+        run: |
+          node --check assets/js/s99lab-analytics.js
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const script=fs.readFileSync('assets/js/s99lab-analytics.js','utf8');
+          assert(script.includes('G-5BFL1HSCXB'));
+          assert(script.includes('choice === "granted"') && script.includes('makeBanner()'));
+          assert(script.includes('decision("denied")'));
+          assert(script.includes('analytics_storage:"denied"'));
+          assert(script.includes('window.gtag("consent", "update"'));
+          assert(script.includes('https://www.googletagmanager.com/gtag/js?id='));
+          assert(!fs.readFileSync('index.md','utf8').includes('googletagmanager.com'));
+          for(const p of ['_layouts/s99lab-home.html','_layouts/s99lab-article.html','smeta-note-index.html','smeta-note-index-en.html','updates.html','privacy.html']){
+            assert(fs.readFileSync(p,'utf8').includes('/assets/js/s99lab-analytics.js'),p);
+          }
+          for(const p of ['structural-drift-tool.html','structural-drift-tool-ja.html']){
+            assert(!fs.readFileSync(p,'utf8').includes('s99lab-analytics.js'),p);
+          }
+          console.log('GA4 opt-in contract: syntax and scope verified');
+          NODE
