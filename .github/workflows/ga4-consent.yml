@@ -1,4 +1,4 @@
-name: GA4 consent contract
+name: GA4 opt-out contract
 on:
   pull_request:
   push:
@@ -21,7 +21,27 @@ jobs:
           import assert from 'node:assert/strict';
           const script=fs.readFileSync('assets/js/s99lab-analytics.js','utf8');
           assert(script.includes('G-5BFL1HSCXB'));
-          assert(script.includes('choice === "granted"') && script.includes('makeBanner()'));
+          import vm from 'node:vm';
+          for (const initial of [null, 'granted', 'denied']) {
+            let choice=initial;
+            const tags=[], clicks={};
+            const window={addEventListener(){}};
+            const document={documentElement:{lang:'ja'},cookie:'',querySelector:()=>null,
+              createElement:kind=>({kind}),head:{appendChild:t=>tags.push(t)},
+              getElementById:id=>({addEventListener:(_,fn)=>{clicks[id]=fn;}})};
+            vm.runInNewContext(script,{window,document,localStorage:{
+              getItem:()=>choice,setItem:(_,v)=>{choice=v;}
+            }});
+            assert.equal(tags.length,initial==='denied'?0:1);
+            assert.equal(choice,initial);
+            clicks['s99lab-disable-analytics']();
+            assert.equal(choice,'denied');
+            assert.equal(window['ga-disable-G-5BFL1HSCXB'],true);
+            clicks['s99lab-allow-analytics']();
+            assert.equal(tags.length,1);
+            assert.equal(window['ga-disable-G-5BFL1HSCXB'],false);
+            assert.equal(window.dataLayer.filter(a=>a[0]==='config').length,1);
+          }
           assert(script.includes('decision("denied")'));
           assert(script.includes('analytics_storage:"denied"'));
           assert(script.includes('window.gtag("consent", "update"'));
@@ -33,5 +53,5 @@ jobs:
           for(const p of ['structural-drift-tool.html','structural-drift-tool-ja.html']){
             assert(!fs.readFileSync(p,'utf8').includes('s99lab-analytics.js'),p);
           }
-          console.log('GA4 opt-in contract: syntax and scope verified');
+          console.log('GA4 opt-out contract: syntax and scope verified');
           NODE
