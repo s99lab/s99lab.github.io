@@ -1,0 +1,33 @@
+{% assign lang = page.lang %}
+{% assign topic = page.canonical_url | split: '/' | last | remove: '.html' | remove: '_JA' | remove: '_EN' %}
+{% assign library = site.data.research_sources %}
+{% assign links = library.routes[topic] %}
+{% assign directory = '/RESEARCH_ARCHIVE_DETAILS.html' %}
+{% if lang == 'ja' %}{% assign directory = '/RESEARCH_ARCHIVE_DETAILS_JA.html' %}{% endif %}
+{% if topic == 'RESEARCH_ARCHIVE_DETAILS' %}{% assign directory = '' %}{% endif %}
+{% capture source_nav %}
+<nav class="source-nav" aria-label="{% if lang == 'ja' %}研究原文{% else %}Original research{% endif %}">
+  {% if links %}
+    {% for link in links %}
+      {% assign work = library.sources[link.key] %}
+      <a{% if forloop.first %} class="source-main"{% endif %} href="{{ work.url | escape }}">{{ link[lang] | escape }}</a>
+    {% endfor %}
+    <a href="{{ directory }}#originals">{% if lang == 'ja' %}原文一覧{% else %}All papers{% endif %}</a>
+  {% else %}
+    <strong>{% if lang == 'ja' %}研究原文{% else %}Original research{% endif %}</strong>
+    {% for group in library.groups %}
+      <a href="{{ directory }}#sources-{{ group.id }}">{{ group[lang] | escape }}</a>
+    {% endfor %}
+  {% endif %}
+</nav>
+{% endcapture %}
+{% capture title_end %}</h1>{{ source_nav }}{% endcapture %}
+<article class="reading-article">{{ content | replace_first: '</h1>', title_end }}</article>
+<nav class="source-end" aria-label="{% if lang == 'ja' %}読後の資料{% else %}Further reading{% endif %}">
+  {% if links %}
+    {% assign first_link = links | first %}
+    {% assign primary = library.sources[first_link.key] %}
+    <a href="{{ primary.url | escape }}">{{ first_link[lang] | escape }}</a>
+  {% endif %}
+  <a href="{{ directory }}#originals">{% if lang == 'ja' %}研究原文・DOI一覧{% else %}All original texts &amp; DOIs{% endif %}</a>
+</nav>

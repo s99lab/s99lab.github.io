@@ -15,6 +15,10 @@ reading_category: RESEARCH
 
 ---
 
+{% capture sources %}{% include research-catalog.html %}{% endcapture %}{{ sources | strip_newlines }}
+
+---
+
 ## 1. Retained-Demand Audit Series
 
 ### 制度接続型デジタル資産 / XRPを用いたストレステスト

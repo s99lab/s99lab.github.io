@@ -42,3 +42,20 @@ body.smeta-reading{margin:0;background:#f7f7f3;color:#18323b;font:16px/1.9 -appl
 a:focus-visible{outline:3px solid #288781;outline-offset:4px}
 @media(max-width:650px){.reading-container{width:calc(100% - 34px)}.reading-navline{min-height:0;flex-wrap:wrap;padding:16px 0;gap:10px 16px}.reading-brand{font-size:21px;flex:0 0 100%}.reading-navline nav{width:100%;justify-content:space-between;gap:8px;font-size:12px}.reading-language{padding:5px 8px}.reading-main{padding-block:27px 40px}.reading-article{padding:18px 16px;font-size:15px;line-height:1.85}.reading-article h1{font-size:26px}.reading-article h2{font-size:21px}.reading-article h3{font-size:18px}.reading-article blockquote{padding:12px 13px}.reading-article th,.reading-article td{padding:6px 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Direct reading paths for search arrivals and readers finishing an article. */
+.source-nav,.source-end{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;font-size:14px;line-height:1.5}
+.source-nav{padding:12px 16px;margin:0 0 22px;background:#eff6f3;border-left:3px solid #317871;border-radius:3px}
+.source-nav a,.source-end a{display:inline-flex;align-items:center;min-height:40px;color:#175d58;text-underline-offset:3px}
+.source-nav .source-main{background:#195c56;color:#fff;padding:9px 14px;border-radius:4px;font-weight:650;text-decoration:none}
+.source-nav .source-main:hover{background:#103f3b;color:#fff;text-decoration:underline}
+.source-end{margin:16px 0 0;justify-content:space-between;font-weight:650}
+.source-catalog{scroll-margin-top:20px}
+.source-catalog p{font-size:14px;color:#435e63}
+.source-catalog ul{padding:0;list-style:none;border-top:1px solid #dce5e0}
+.source-catalog li{margin:0;border-bottom:1px solid #dce5e0}
+.source-catalog li a{display:flex;justify-content:space-between;align-items:center;gap:12px;line-height:1.55;padding:12px 4px;text-decoration:none}
+.source-catalog li a span{text-decoration:underline;text-underline-offset:3px}
+.source-catalog li a:hover{background:#eff6f3}
+.source-catalog small{font-size:12px;letter-spacing:.04em;color:#456362}
+@media(max-width:520px){.source-nav{gap:2px 14px;padding:10px 12px}.source-nav strong,.source-nav .source-main{width:100%}.source-nav .source-main{justify-content:center;min-height:44px}.source-end{gap:0 14px}}

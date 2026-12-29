@@ -69,7 +69,7 @@ description: "s99Lab is an independent lab connecting research, social observati
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>02 / RESEARCH</span></div>
             <h3 id="smeta-card-research">Research</h3><p>Two full research series in their own repositories, and four distinct Jxiv preprints.</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="#research-map">Research overview</a><a class="smeta-card-link" href="RESEARCH_ARCHIVE_DETAILS.html">Detailed research archive</a></div>
+            <div class="smeta-card-links"><a class="smeta-card-link" href="#research-map">Research overview</a><a class="smeta-card-link" href="RESEARCH_ARCHIVE_DETAILS.html#originals">Original texts &amp; DOIs</a></div>
           </article>
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>03 / WRITING</span></div>
@@ -98,7 +98,7 @@ description: "s99Lab is an independent lab connecting research, social observati
             <ul class="smeta-branch-list">
               <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series">Papers 1–6: original research</a></strong><span>Archive, summaries, and full papers</span></li>
               <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii">Phase II: research design</a></strong><span>Operator inventory, costs, alternatives</span></li>
-              <li><strong><a href="WHAT_IS_RETAINED_DEMAND.html">What is retained demand?</a></strong><span>A short introduction</span></li>
+              <li><strong><a href="WHAT_IS_RETAINED_DEMAND.html">What is retained demand?</a></strong><span>A short introduction · <a href="https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf">Paper 1 · PDF</a></span></li>
             </ul>
           </article>
           <article class="smeta-branch">
@@ -106,7 +106,7 @@ description: "s99Lab is an independent lab connecting research, social observati
             <h3>AAS / Human–AI Collaboration</h3><p>Studying judgment, roles, context, and records in sustained human–AI work.</p>
             <ul class="smeta-branch-list">
               <li><strong><a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/tree/main/papers">AAS / Tri-Layer: Parts I–IV</a></strong><span>Human, AI assistance, and external records</span></li>
-              <li><strong><a href="WHAT_IS_STRUCTURAL_DRIFT.html">Structural Drift</a></strong><span>When the history of judgment becomes obscured</span></li>
+              <li><strong><a href="WHAT_IS_STRUCTURAL_DRIFT.html">Structural Drift</a></strong><span>When the history of judgment becomes obscured · <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md">Read the research note</a></span></li>
               <li><strong><a href="AAS_FORMATION_NOTE_EN.html">Why AAS was developed</a></strong><span>Its formation and original questions</span></li>
             </ul>
           </article>

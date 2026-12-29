@@ -1,0 +1,170 @@
+sources:
+  note:
+    url: https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md
+    en: Structural Drift · Research note
+    ja: 構造的ドリフト · 研究ノート本文
+  drift:
+    url: https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.pdf
+    en: Structural Drift · PDF
+    ja: 構造的ドリフト · PDF
+  a1:
+    url: https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf
+    en: Part I · Tri-Layer Architecture and Ambient Alignment Sync
+    ja: Part I · 三層構造とAASの基本枠組み
+  a2:
+    url: https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_2_operational_definition_state_based_classification_aas.pdf
+    en: Part II · Operational definition and classification of AAS
+    ja: Part II · AASの操作的定義と状態分類
+  a3:
+    url: https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_3_conditions_and_limits_of_structural_redescription_for_record_deficient_cases.pdf
+    en: Part III · Limits of reconstruction from incomplete records
+    ja: Part III · 記録が不完全な場合の再記述の限界
+  a4:
+    url: https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_4_Reconstructing_Longitudinal_Human_AI_Interaction_from_a_Bounded_Archive.pdf
+    en: Part IV · Reconstructing a long-term human–AI interaction
+    ja: Part IV · 長期的な人間とAIの対話を再構成する事例研究
+  r1:
+    url: https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf
+    en: Paper 1 · From Usage to Retained Demand
+    ja: Paper 1 · 利用から保持需要へ
+  r2:
+    url: https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_2_Expansion_Is_Not_Closure_v2_0.pdf
+    en: Paper 2 · Expansion Is Not Closure
+    ja: Paper 2 · インフラの拡大と決済の完結
+  r3:
+    url: https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_3_From_Retained_Demand_to_Required_Liquidity_Density_v2_0.pdf
+    en: Paper 3 · From Retained Demand to Required Liquidity Density
+    ja: Paper 3 · 保持需要と必要な流動性密度
+  r4:
+    url: https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_4_Compression_Bypass_and_Amplification_v2_0.pdf
+    en: Paper 4 · Compression, Bypass, and Amplification
+    ja: Paper 4 · 圧縮・迂回・増幅
+  r5:
+    url: https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_5_Evidence_Before_Sizing_v2_0.pdf
+    en: Paper 5 · Evidence Before Sizing
+    ja: Paper 5 · 規模の推定に先立つ証拠の点検
+  r6:
+    url: https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_6_After_User_Abstraction_v5_0.pdf
+    en: Paper 6 · After User Abstraction
+    ja: Paper 6 · 利用者から見えなくなった後の保持需要
+  rs:
+    url: https://doi.org/10.51094/jxiv.4696
+    en: Reality Stabilizer
+    ja: Reality Stabilizer（現実接触の点検）
+  sc:
+    url: https://doi.org/10.51094/jxiv.6215
+    en: Structure-Change Sensor v0.1
+    ja: 構造変化センサー v0.1
+  audit:
+    url: https://doi.org/10.51094/jxiv.6999
+    en: SC evidence audit · exploratory preprint, v2
+    ja: SCの証拠監査（独立した探索的研究・第2版）
+  eaa:
+    url: https://doi.org/10.51094/jxiv.6148
+    en: Empirical Audit Architecture
+    ja: 実証監査アーキテクチャ
+  aasdoi:
+    url: https://doi.org/10.17605/OSF.IO/J29HK
+    en: AAS project DOI
+    ja: AASプロジェクト DOI
+  rddoi:
+    url: https://doi.org/10.17605/OSF.IO/VQDUJ
+    en: Series DOI
+    ja: シリーズ DOI
+groups:
+- id: aas
+  en: AAS & Structural Drift
+  ja: AASと構造的ドリフト
+  info_en: Research note and series papers in English. Part IV extends the original trilogy.
+  info_ja: 研究ノートとシリーズ原稿は英語です。Part IVは三部作の拡張研究です。
+  items:
+  - note
+  - drift
+  - a1
+  - a2
+  - a3
+  - a4
+  - aasdoi
+- id: rd
+  en: Retained demand
+  ja: 保持需要
+  info_en: Six working papers in English. Start with Paper 1 for the audit framework.
+  info_ja: 全6本の英語原稿です。分析の枠組みはPaper 1で説明しています。
+  items:
+  - r1
+  - r2
+  - r3
+  - r4
+  - r5
+  - r6
+  - rddoi
+- id: jx
+  en: Jxiv preprints
+  ja: Jxivプレプリント
+  info_en: Japanese originals. Each DOI opens the corresponding preprint record.
+  info_ja: 各論文のDOIからJxivの公開記録と原文に進めます。
+  items:
+  - rs
+  - sc
+  - audit
+  - eaa
+routes:
+  WHAT_IS_STRUCTURAL_DRIFT:
+  - key: note
+    en: Read the research note
+    ja: 研究ノートを読む（英語）
+  - key: drift
+    en: Full PDF
+    ja: 全文PDF
+  - key: aasdoi
+    en: AAS project DOI
+    ja: AASプロジェクト DOI
+  STRUCTURAL_DRIFT_CHECKLIST:
+  - key: note
+    en: Read the research note
+    ja: 研究ノートを読む（英語）
+  - key: drift
+    en: Full PDF
+    ja: 全文PDF
+  - key: aasdoi
+    en: AAS project DOI
+    ja: AASプロジェクト DOI
+  AAS_FORMATION_NOTE:
+  - key: a1
+    en: AAS Part I · PDF
+    ja: AAS 第1部（英語PDF）
+  - key: note
+    en: Structural Drift note
+    ja: 構造的ドリフト研究ノート
+  - key: aasdoi
+    en: AAS project DOI
+    ja: AASプロジェクト DOI
+  WHAT_IS_RETAINED_DEMAND:
+  - key: r1
+    en: From Usage to Retained Demand · PDF
+    ja: 利用から保持需要へ（英語PDF）
+  - key: rddoi
+    en: Series DOI
+    ja: シリーズ DOI
+  RETAINED_DEMAND_EVIDENCE_CHECKLIST:
+  - key: r1
+    en: From Usage to Retained Demand · PDF
+    ja: 利用から保持需要へ（英語PDF）
+  - key: rddoi
+    en: Series DOI
+    ja: シリーズ DOI
+  REALITY_STABILIZER:
+  - key: rs
+    en: Read the Jxiv preprint (Japanese)
+    ja: Jxivで原文を読む
+  STRUCTURE_CHANGE_SENSOR:
+  - key: sc
+    en: Read the Jxiv preprint (Japanese)
+    ja: Jxivで原文を読む
+  - key: audit
+    en: Separate SC evidence audit
+    ja: 別稿・SCの証拠監査
+  EMPIRICAL_AUDIT_ARCHITECTURE:
+  - key: eaa
+    en: Read the Jxiv preprint (Japanese)
+    ja: Jxivで原文を読む
