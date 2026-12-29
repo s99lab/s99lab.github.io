@@ -32,6 +32,8 @@ Structure-Change Sensor (SC) is a public method for detecting and preserving **c
 
 Its purpose is not to declare what a change means. Its purpose is to preserve places in the record that may deserve later interpretation and review.
 
+<!-- optional-research-source -->
+
 ---
 
 ## Why this method exists

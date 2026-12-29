@@ -31,6 +31,8 @@ It focuses on the quiet loss of human judgment boundaries under the intellectual
 
 AAS is not a claim about AI consciousness or authorship; it is a framework for keeping human judgment, AI assistance, external records, and revision conditions distinguishable over time.
 
+<!-- optional-research-source -->
+
 ---
 
 ## 0. Abstract

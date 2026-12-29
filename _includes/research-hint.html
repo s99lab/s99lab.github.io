@@ -1,0 +1,29 @@
+<aside class="reading-hint">
+  {% if lang == 'ja' %}
+    {% case topic %}
+    {% when 'WHAT_IS_STRUCTURAL_DRIFT' %}
+      このページでは、構造的ドリフトの概要を、架空のチームを例に解説します。研究の背景まで知りたい方は、<a href="{{ primary.url | escape }}">研究ノート原文（英語）</a>もご覧いただけます。
+    {% when 'WHAT_IS_RETAINED_DEMAND' %}
+      この先では、具体例を交えて保持需要の考え方を解説します。分析の枠組みを詳しく知りたい方には、<a href="{{ primary.url | escape }}">シリーズ第1論文（英語PDF）</a>もあります。
+    {% when 'AAS_FORMATION_NOTE' %}
+      このページでは、AASが生まれた背景をたどります。三層構造の詳しい説明は<a href="{{ primary.url | escape }}">AAS 第1部（英語PDF）</a>にあります。
+    {% when 'STRUCTURAL_DRIFT_CHECKLIST', 'RETAINED_DEMAND_EVIDENCE_CHECKLIST' %}
+      このページの項目に沿って点検できます。考え方の背景を詳しく知りたい方は、<a href="{{ primary.url | escape }}">研究原文（英語）</a>もご覧いただけます。
+    {% else %}
+      この先では、手法の考え方と使い方を解説します。詳しい研究内容は<a href="{{ primary.url | escape }}">Jxivの原文</a>でも確認できます。
+    {% endcase %}
+  {% else %}
+    {% case topic %}
+    {% when 'WHAT_IS_STRUCTURAL_DRIFT' %}
+      This guide explains structural drift through a simple example of a team making a decision with AI. For the research behind the example, see the <a href="{{ primary.url | escape }}">original research note</a>.
+    {% when 'WHAT_IS_RETAINED_DEMAND' %}
+      This guide uses an example to explain retained demand. For the full audit framework, see <a href="{{ primary.url | escape }}">Paper 1 (PDF)</a>.
+    {% when 'AAS_FORMATION_NOTE' %}
+      This note explains how AAS came about. For the full framework, see <a href="{{ primary.url | escape }}">AAS Part I (PDF)</a>.
+    {% when 'STRUCTURAL_DRIFT_CHECKLIST', 'RETAINED_DEMAND_EVIDENCE_CHECKLIST' %}
+      You can work through the checklist on this page. For the reasoning behind it, see the <a href="{{ primary.url | escape }}">original research</a>.
+    {% else %}
+      This page explains the method and its scope. For the full study, see the <a href="{{ primary.url | escape }}">original Jxiv preprint in Japanese</a>.
+    {% endcase %}
+  {% endif %}
+</aside>

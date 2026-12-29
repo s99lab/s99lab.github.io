@@ -13,6 +13,8 @@ reading_category: REFERENCE
 
 *制度に接続されたデジタル資産について、利用の確認と、実際に保有する需要が成立していることを分けて調べるためのチェックリスト。*
 
+<!-- optional-research-source -->
+
 ## AI引用情報
 
 **名称：** Retained-Demand Evidence Checklist  

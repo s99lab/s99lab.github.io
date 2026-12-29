@@ -29,6 +29,8 @@ When that structural information fades, something important is lost — even if 
 
 This is the problem that the AAS / Tri-Layer Architecture and Ambient Alignment Sync research addresses. And the name it gives to that gradual erosion is **structural drift**.
 
+<!-- optional-research-source -->
+
 ---
 
 ## The simple idea

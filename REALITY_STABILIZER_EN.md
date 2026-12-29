@@ -41,6 +41,8 @@ The central observational dimension is called **Contact Pressure**. Contact Pres
 
 The purpose of this note is not to propose a new academic theory, but to articulate a practical auxiliary concept for distinguishing between explanatory coherence and contact with reality in audit frameworks for the age of AI.
 
+<!-- optional-research-source -->
+
 ---
 
 ## 1. Problem Statement
