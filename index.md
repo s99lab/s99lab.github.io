@@ -103,14 +103,12 @@ description: "s99Lab is an independent lab connecting research, social observati
               <a href="https://github.com/s99lab/retained-demand-audit-series">Research repository (GitHub)</a>
             </div>
           </article>
-          <article class="smeta-branch">
+          <article class="smeta-branch" id="aas-series">
             <span class="smeta-branch-tag">SERIES 02 · HUMAN × AI</span>
             <h3>AAS / <span>Human–AI</span> Collaboration</h3>
-            <p>How can we trace decisions and responsibilities over time when people work with AI?</p>
+            <p>AAS explores how to keep track of human decisions and AI contributions over time.</p>
             {% capture choices %}{% include research-paths.html series="aas" home="yes" %}{% endcapture %}{{ choices | strip_newlines }}
             <div class="series-resources">
-              <strong>Related material</strong>
-              <a href="AAS_FORMATION_NOTE_EN.html">Why AAS was developed</a>
               <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment">Research repository (GitHub)</a>
             </div>
           </article>
@@ -192,7 +190,7 @@ description: "s99Lab is an independent lab connecting research, social observati
         <p>Not sure where to begin? Follow the question that interests you.</p>
         <nav class="smeta-bottom-links" aria-label="Reading paths">
           <a href="WHY_THIS_ARCHIVE_EXISTS.html">Researcher's motivation →</a>
-          <a href="AAS_FORMATION_NOTE_EN.html">Why AAS was developed →</a>
+          <a href="AAS_FORMATION_NOTE_EN.html">Why AAS matters →</a>
           <a href="JXIV_PUBLICATIONS.html">Jxiv preprint index →</a>
           <a href="smeta-note-index-en.html">Research essays →</a>
         </nav>

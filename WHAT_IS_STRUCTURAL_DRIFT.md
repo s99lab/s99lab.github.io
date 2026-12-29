@@ -5,14 +5,16 @@ title: "What Is Structural Drift?"
 canonical_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html
 alternate_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html
 alternate_lang: ja
-reading_category: REFERENCE
+reading_category: The problem AAS addresses
 ---
 # What Is Structural Drift?
 
 **Language: English** ｜ [日本語](WHAT_IS_STRUCTURAL_DRIFT_JA.html) ｜ [Home](index.html)
 
 
-A short guide for general readers
+AAS research examines how a decision can survive even as the record of who made it and on what assumptions gradually fades. We call this <span class="drift-term">structural drift</span>.
+
+<p class="aas-example">Suppose AI suggests a plan and a person agrees only if funding is secured. After several summaries, the record simply says “Approved.”</p>
 
 ---
 
@@ -27,7 +29,7 @@ There is a quieter problem that tends to build up over time: the gradual erosion
 
 When that structural information fades, something important is lost — even if every individual answer still looks correct.
 
-This is the problem that the AAS / Tri-Layer Architecture and Ambient Alignment Sync research addresses. And the name it gives to that gradual erosion is **structural drift**.
+AAS (Ambient Alignment Sync) explores how to keep human judgment, AI assistance and external records distinct so that people can revisit how a decision was made.
 
 <!-- optional-research-source -->
 

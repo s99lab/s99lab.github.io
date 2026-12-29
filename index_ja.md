@@ -103,14 +103,12 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
               <a href="https://github.com/s99lab/retained-demand-audit-series">研究リポジトリ（GitHub）</a>
             </div>
           </article>
-          <article class="smeta-branch">
+          <article class="smeta-branch" id="aas-series">
             <span class="smeta-branch-tag">SERIES 02 · HUMAN × AI</span>
             <h3>AAS / <span>Human–AI</span> Collaboration</h3>
-            <p>人間とAIが長く協働するとき、誰が何を判断したのかを後から確かめる方法を研究します。</p>
+            <p>AASは、人間とAIが長く協働しても、誰が何を判断したのかを後から確かめられるようにするための考え方です。</p>
             {% capture choices %}{% include research-paths.html series="aas" home="yes" %}{% endcapture %}{{ choices | strip_newlines }}
             <div class="series-resources">
-              <strong>関連資料</strong>
-              <a href="AAS_FORMATION_NOTE_JA.html">AASの形成背景</a>
               <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment">研究リポジトリ（GitHub）</a>
             </div>
           </article>
@@ -192,7 +190,7 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
         <p>どこから読むか迷ったら、関心に近い問いから。</p>
         <nav class="smeta-bottom-links" aria-label="読書の入口">
           <a href="WHY_THIS_ARCHIVE_EXISTS_JA.html">研究の出発点 →</a>
-          <a href="AAS_FORMATION_NOTE_JA.html">AASの形成背景 →</a>
+          <a href="AAS_FORMATION_NOTE_JA.html">なぜAASが必要なのか →</a>
           <a href="JXIV_PUBLICATIONS_JA.html">Jxiv公開研究一覧 →</a>
           <a href="smeta-note-index.html">研究者のエッセイ →</a>
         </nav>
