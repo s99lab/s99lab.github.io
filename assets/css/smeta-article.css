@@ -54,7 +54,7 @@ a:focus-visible{outline:3px solid #288781;outline-offset:4px}
 .source-catalog ul{padding:0;list-style:none;border-top:1px solid #dce5e0}
 .source-catalog li{margin:0;border-bottom:1px solid #dce5e0}
 .source-catalog li a{display:flex;justify-content:space-between;align-items:center;gap:12px;line-height:1.55;padding:12px 4px;text-decoration:none}
-.source-catalog li a span{text-decoration:underline;text-underline-offset:3px}
+.source-catalog li a span{min-width:0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px}
 .source-catalog li a:hover{background:#eff6f3}
-.source-catalog small{font-size:12px;letter-spacing:.04em;color:#456362}
+.source-catalog small{flex:0 0 auto;white-space:nowrap;font-size:12px;letter-spacing:.04em;color:#456362}
 @media(max-width:520px){.source-nav{gap:2px 14px;padding:10px 12px}.source-nav strong{width:100%}.source-end{gap:0 14px}}
