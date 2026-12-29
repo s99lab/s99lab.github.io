@@ -1,0 +1,36 @@
+{% assign suffix = '' %}
+{% if page.lang == 'ja' %}{% assign suffix = '_JA' %}{% endif %}
+{% assign archive = '/RESEARCH_ARCHIVE_DETAILS' | append: suffix | append: '.html' %}
+{% if include.series == 'rd' %}
+  {% assign intro_page = '/WHAT_IS_RETAINED_DEMAND' %}
+  {% assign overview_id = '1-retained-demand-audit-series' %}
+  {% if page.lang == 'ja' %}
+    {% assign path_name = '保持需要' %}
+    {% assign intro_text = '保持需要とは何か' %}
+    {% assign overview_text = '全6本の関係と読む順番' %}
+    {% assign papers_text = 'Paper 1–6（英語PDF）・シリーズDOI' %}
+  {% else %}
+    {% assign path_name = 'Retained demand' %}
+    {% assign intro_text = 'What is retained demand?' %}
+    {% assign overview_text = 'How the six papers fit together and where to start' %}
+    {% assign papers_text = 'Papers 1–6 (PDF) and series DOI' %}
+  {% endif %}
+{% else %}
+  {% assign intro_page = '/WHAT_IS_STRUCTURAL_DRIFT' %}
+  {% assign overview_id = '2-aas--tri-layer-architecture-and-ambient-alignment-sync-series' %}
+  {% assign path_name = 'AAS' %}
+  {% if page.lang == 'ja' %}
+    {% assign intro_text = '構造的ドリフトとは何か' %}
+    {% assign overview_text = '三層構造と全4本の読む順番' %}
+    {% assign papers_text = 'Part I–IV（英語PDF）・研究ノート・DOI' %}
+  {% else %}
+    {% assign intro_text = 'What is structural drift?' %}
+    {% assign overview_text = 'The three layers and the reading order for Parts I–IV' %}
+    {% assign papers_text = 'Parts I–IV (PDF), research note and project DOI' %}
+  {% endif %}
+{% endif %}
+<nav class="research-paths" aria-label="{{ path_name }}{% if page.lang == 'ja' %}の読み方{% else %} reading options{% endif %}">
+  <a href="{{ intro_page }}{{ suffix }}.html"{% if include.current == 'intro' %} aria-current="page"{% endif %}><strong>{% if page.lang == 'ja' %}解説{% else %}Introduction{% endif %}</strong>{% if include.home %}<span>{{ intro_text }}</span>{% endif %}</a>
+  <a href="{{ archive }}#{{ overview_id }}"{% if include.current == 'overview' %} aria-current="location"{% endif %}><strong>{% if page.lang == 'ja' %}研究の全体像{% else %}Research overview{% endif %}</strong>{% if include.home %}<span>{{ overview_text }}</span>{% endif %}</a>
+  <a href="{{ archive }}#sources-{{ include.series }}"{% if include.current == 'papers' %} aria-current="location"{% endif %}><strong>{% if page.lang == 'ja' %}原文・DOI一覧{% else %}Full texts &amp; DOIs{% endif %}</strong>{% if include.home %}<span>{{ papers_text }}</span>{% endif %}</a>
+</nav>

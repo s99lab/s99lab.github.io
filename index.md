@@ -89,26 +89,30 @@ description: "s99Lab is an independent lab connecting research, social observati
         <div class="smeta-section-heading"><div><span class="smeta-kicker">RESEARCH / IN DETAIL</span><h2 id="smeta-map-title">Research publications at a glance</h2></div><p class="smeta-section-desc">A closer look at RESEARCH, one of the four categories above. Research series and Jxiv publications are presented separately.</p></div>
         <div class="smeta-series-intro">
           <h3 id="smeta-series-title">Research series <span>2 independent tracks</span></h3>
-          <p>Two independent research series with different subjects. The full papers are kept in their respective GitHub repositories.</p>
+          <p>Start with a short introduction, explore how the papers fit together, or go straight to the full texts.</p>
         </div>
         <div class="smeta-branches" aria-labelledby="smeta-series-title">
           <article class="smeta-branch">
             <span class="smeta-branch-tag">SERIES 01 · DIGITAL ASSETS</span>
-            <h3>Retained-Demand Audit Series</h3><p>Distinguishing visible usage from the need to hold digital assets in institutional infrastructure.</p>
-            <ul class="smeta-branch-list">
-              <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series">Papers 1–6: original research</a></strong><span>Archive, summaries, and full papers</span></li>
-              <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii">Phase II: research design</a></strong><span>Operator inventory, costs, alternatives</span></li>
-              <li><strong><a href="WHAT_IS_RETAINED_DEMAND.html">What is retained demand?</a></strong><span>A short introduction · <a href="https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf">Paper 1 · PDF</a></span></li>
-            </ul>
+            <h3>Retained-Demand Audit Series</h3>
+            <p>When does using a digital asset create a need to hold it?</p>
+            {% capture choices %}{% include research-paths.html series="rd" home="yes" %}{% endcapture %}{{ choices | strip_newlines }}
+            <div class="series-resources">
+              <strong>Related material</strong>
+              <a href="https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii">Phase II design notes (GitHub)</a>
+              <a href="https://github.com/s99lab/retained-demand-audit-series">Research repository (GitHub)</a>
+            </div>
           </article>
           <article class="smeta-branch">
             <span class="smeta-branch-tag">SERIES 02 · HUMAN × AI</span>
-            <h3>AAS / Human–AI Collaboration</h3><p>Studying judgment, roles, context, and records in sustained human–AI work.</p>
-            <ul class="smeta-branch-list">
-              <li><strong><a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/tree/main/papers">AAS / Tri-Layer: Parts I–IV</a></strong><span>Human, AI assistance, and external records</span></li>
-              <li><strong><a href="WHAT_IS_STRUCTURAL_DRIFT.html">Structural Drift</a></strong><span>When the history of judgment becomes obscured · <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md">Read the research note</a></span></li>
-              <li><strong><a href="AAS_FORMATION_NOTE_EN.html">Why AAS was developed</a></strong><span>Its formation and original questions</span></li>
-            </ul>
+            <h3>AAS / <span>Human–AI</span> Collaboration</h3>
+            <p>How can we trace decisions and responsibilities over time when people work with AI?</p>
+            {% capture choices %}{% include research-paths.html series="aas" home="yes" %}{% endcapture %}{{ choices | strip_newlines }}
+            <div class="series-resources">
+              <strong>Related material</strong>
+              <a href="AAS_FORMATION_NOTE_EN.html">Why AAS was developed</a>
+              <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment">Research repository (GitHub)</a>
+            </div>
           </article>
         </div>
         <section class="smeta-jxiv-section" aria-labelledby="smeta-jxiv-title">
@@ -121,25 +125,25 @@ description: "s99Lab is an independent lab connecting research, social observati
               <span class="smeta-jxiv-tag">01 / REALITY CONTACT</span>
               <h4>Reality Stabilizer / Contact Pressure</h4>
               <p>Distinguishing coherent explanations from contact with institutional, financial, and practical constraints.</p>
-              <div class="smeta-jxiv-links"><a href="REALITY_STABILIZER_EN.html">Overview</a><a href="https://doi.org/10.51094/jxiv.4696">Original DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="REALITY_STABILIZER_EN.html">Introduction</a><a href="https://doi.org/10.51094/jxiv.4696">Japanese preprint (Jxiv DOI) ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">02 / CHANGE DETECTION</span>
               <h4>Structure-Change Sensor (SC)</h4>
               <p>Detecting and preserving possible points of structural change in long records for later inspection.</p>
-              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR.html">Overview</a><a href="https://doi.org/10.51094/jxiv.6215">Original DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR.html">Introduction</a><a href="https://doi.org/10.51094/jxiv.6215">Japanese preprint (Jxiv DOI) ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">03 / EVIDENCE AUDIT</span>
               <h4>Empirical Audit Architecture (EAA)</h4>
               <p>Making evidence reconstructions by multiple AI systems comparable and traceable.</p>
-              <div class="smeta-jxiv-links"><a href="EMPIRICAL_AUDIT_ARCHITECTURE.html">Overview</a><a href="https://doi.org/10.51094/jxiv.6148">Original DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="EMPIRICAL_AUDIT_ARCHITECTURE.html">Introduction</a><a href="https://doi.org/10.51094/jxiv.6148">Japanese preprint (Jxiv DOI) ↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">04 / OBSERVATION &amp; MEANING</span>
               <h4>SC Evidence Audit · 44 Revision Pairs</h4>
               <p>A separate exploratory audit of 44 retrospective revision pairs, distinguishing a structural-change candidate from its later interpretation. Not a prospective validation.</p>
-              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR.html">SC research lineage</a><a href="https://doi.org/10.51094/jxiv.6999">Original DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR.html">Related SC introduction</a><a href="https://doi.org/10.51094/jxiv.6999">Japanese preprint (Jxiv DOI) ↗</a></div>
             </article>
           </div>
           <p class="smeta-map-caption">See the <a href="JXIV_PUBLICATIONS.html">Jxiv publication register</a> for bibliographic details and original sources.</p>
@@ -188,8 +192,8 @@ description: "s99Lab is an independent lab connecting research, social observati
         <p>Not sure where to begin? Follow the question that interests you.</p>
         <nav class="smeta-bottom-links" aria-label="Reading paths">
           <a href="WHY_THIS_ARCHIVE_EXISTS.html">Researcher's motivation →</a>
-          <a href="AAS_FORMATION_NOTE_EN.html">Human–AI collaboration →</a>
-          <a href="JXIV_PUBLICATIONS.html">Original preprints →</a>
+          <a href="AAS_FORMATION_NOTE_EN.html">Why AAS was developed →</a>
+          <a href="JXIV_PUBLICATIONS.html">Jxiv preprint index →</a>
           <a href="smeta-note-index-en.html">Research essays →</a>
         </nav>
       </div>

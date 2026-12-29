@@ -8,18 +8,40 @@
 {% if links %}
   {% assign first_link = links | first %}
   {% assign primary = library.sources[first_link.key] %}
-  {% capture reading_hint %}{% include research-hint.html %}{% endcapture %}
+  {% capture reading_hint %}
+    {% include research-hint.html %}
+    {% case topic %}
+      {% when 'WHAT_IS_RETAINED_DEMAND' %}{% include research-paths.html series="rd" current="intro" %}
+      {% when 'RETAINED_DEMAND_EVIDENCE_CHECKLIST' %}{% include research-paths.html series="rd" %}
+      {% when 'WHAT_IS_STRUCTURAL_DRIFT' %}{% include research-paths.html series="aas" current="intro" %}
+      {% when 'AAS_FORMATION_NOTE', 'STRUCTURAL_DRIFT_CHECKLIST' %}{% include research-paths.html series="aas" %}
+      {% else %}
+        <nav class="research-paths" aria-label="Jxiv">
+          {% if lang == 'ja' %}
+            <a href="/index_ja.html#smeta-jxiv-title">研究の解説</a><a href="/JXIV_PUBLICATIONS_JA.html">Jxiv公開研究一覧</a><a href="{{ directory }}#sources-jx">原文・DOI一覧</a>
+          {% else %}
+            <a href="/#smeta-jxiv-title">Introductions</a><a href="/JXIV_PUBLICATIONS.html">Jxiv preprint index</a><a href="{{ directory }}#sources-jx">Full texts &amp; DOIs</a>
+          {% endif %}
+        </nav>
+    {% endcase %}
+  {% endcapture %}
   <article class="reading-article">{{ content | replace_first: '<!-- optional-research-source -->', reading_hint }}</article>
 {% else %}
   {% capture title_end %}</h1>
-    <nav class="source-nav" aria-label="{% if lang == 'ja' %}研究原文{% else %}Original research{% endif %}">
-      <strong>{% if lang == 'ja' %}研究原文{% else %}Original research{% endif %}</strong>
-      {% for group in library.groups %}
-        <a href="{{ directory }}#sources-{{ group.id }}">{{ group[lang] | escape }}</a>
-      {% endfor %}
+    <nav class="source-nav" aria-label="{% if lang == 'ja' %}研究の読み方{% else %}Research navigation{% endif %}">
+      {% if lang == 'ja' %}
+        <a href="/index_ja.html#research-map">解説を選ぶ</a><a href="{{ directory }}#reading-paths">研究の全体像</a><a href="{{ directory }}#originals">原文・DOI一覧</a>
+      {% else %}
+        <a href="/#research-map">Introductions</a><a href="{{ directory }}#reading-paths">Research overview</a><a href="{{ directory }}#originals">Full texts &amp; DOIs</a>
+      {% endif %}
     </nav>
   {% endcapture %}
-  <article class="reading-article">{{ content | replace_first: '</h1>', title_end }}</article>
+  {% assign article_body = content | replace_first: '</h1>', title_end %}
+  {% if topic == 'CONCEPT_MAP' %}
+    {% capture table_hint %}<p class="table-hint">{% if lang == 'ja' %}表の右側が見えないときは、表を横にスクロールしてください。{% else %}Scroll across the table to see any columns outside the frame.{% endif %}</p><table tabindex="0">{% endcapture %}
+    {% assign article_body = article_body | replace_first: '<table>', table_hint %}
+  {% endif %}
+  <article class="reading-article">{{ article_body }}</article>
 {% endif %}
 <nav class="source-end" aria-label="{% if lang == 'ja' %}読後の資料{% else %}Further reading{% endif %}">
   {% for link in links %}

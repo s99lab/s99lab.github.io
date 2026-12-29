@@ -58,3 +58,24 @@ a:focus-visible{outline:3px solid #288781;outline-offset:4px}
 .source-catalog li a:hover{background:#eff6f3}
 .source-catalog small{flex:0 0 auto;white-space:nowrap;font-size:12px;letter-spacing:.04em;color:#456362}
 @media(max-width:520px){.source-nav{gap:2px 14px;padding:10px 12px}.source-nav strong{width:100%}.source-end{gap:0 14px}}
+
+/* Keep reading choices and citation links accessible at narrow widths. */
+.research-paths,.catalog-jumps{display:flex;align-items:center;flex-wrap:wrap;gap:2px 16px;font-size:14px;line-height:1.5;margin:10px 0 15px}
+.research-paths a,.catalog-jumps a{display:inline-flex;align-items:center;min-height:44px;color:#195e58;text-underline-offset:4px}
+.research-paths a[aria-current]{color:#405b58;text-decoration:none;border-bottom:2px solid #407e79}
+.research-paths a[aria-current] strong{color:inherit}
+.reading-hint{margin-bottom:6px}
+.source-catalog h3,.reading-article h2,#reading-paths{scroll-margin-top:18px}
+#reading-paths{border-top:1px solid #dce5df;padding-top:18px}
+#reading-paths strong{flex-basis:100%}
+.reading-article:has(.table-hint) table{overflow-wrap:normal;word-break:normal}
+.reading-article:has(.table-hint) td code{white-space:nowrap}
+.reading-article table:not(:has(th)) td{min-width:0}
+.reading-article td a[href*="/alise-article-index/"]{white-space:nowrap}
+.reading-article:has(.table-hint) table:has(th:nth-child(3)) :is(th,td){min-width:10em}
+.reading-article .table-hint{font-size:13px;line-height:1.6;color:#466460}
+@media(min-width:890px){.reading-article .table-hint{display:none}}
+@media(max-width:600px){
+  .research-paths,.source-nav{font-size:13px;gap:2px 12px}
+  .source-nav a,.research-paths a,.catalog-jumps a{min-height:44px}
+}

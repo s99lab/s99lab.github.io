@@ -89,26 +89,30 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
         <div class="smeta-section-heading"><div><span class="smeta-kicker">RESEARCH / 詳細</span><h2 id="smeta-map-title">研究成果の全体像</h2></div><p class="smeta-section-desc">上の4分類のうち「研究・論文」の詳細です。研究シリーズとJxiv公開研究を分けて紹介します。</p></div>
         <div class="smeta-series-intro">
           <h3 id="smeta-series-title">研究シリーズ <span>2系統</span></h3>
-          <p>異なる題材を扱う、2つの独立した研究シリーズです。論文の原本はそれぞれのGitHubリポジトリで公開しています。</p>
+          <p>初めての方は短い解説から。研究の構成や論文の原文も、ここから直接選べます。</p>
         </div>
         <div class="smeta-branches" aria-labelledby="smeta-series-title">
           <article class="smeta-branch">
             <span class="smeta-branch-tag">SERIES 01 · DIGITAL ASSETS</span>
-            <h3>Retained-Demand Audit Series</h3><p>制度に接続されたデジタル資産の「利用」と「保持需要」を分けて調べる。</p>
-            <ul class="smeta-branch-list">
-              <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series">Paper 1–6：研究シリーズ原本</a></strong><span>公開アーカイブ／要約／各論文</span></li>
-              <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii">Phase II：追加研究設計</a></strong><span>運用者の在庫、費用、代替インフラ</span></li>
-              <li><strong><a href="WHAT_IS_RETAINED_DEMAND_JA.html">保持需要とは何か</a></strong><span>最初に読む短い解説 · <a href="https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf">Paper 1 原文（英語PDF）</a></span></li>
-            </ul>
+            <h3>Retained-Demand Audit Series</h3>
+            <p>デジタル資産を使うことと、保有し続ける必要が生じることの違いを調べます。</p>
+            {% capture choices %}{% include research-paths.html series="rd" home="yes" %}{% endcapture %}{{ choices | strip_newlines }}
+            <div class="series-resources">
+              <strong>関連資料</strong>
+              <a href="https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii">Phase IIの研究設計（GitHub）</a>
+              <a href="https://github.com/s99lab/retained-demand-audit-series">研究リポジトリ（GitHub）</a>
+            </div>
           </article>
           <article class="smeta-branch">
             <span class="smeta-branch-tag">SERIES 02 · HUMAN × AI</span>
-            <h3>AAS / Human–AI Collaboration</h3><p>長期協働における判断・役割・文脈・外部記録を研究する。</p>
-            <ul class="smeta-branch-list">
-              <li><strong><a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/tree/main/papers">AAS / Tri-Layer：Part I–IV</a></strong><span>人間・AI支援・外部記録の三層</span></li>
-              <li><strong><a href="WHAT_IS_STRUCTURAL_DRIFT_JA.html">Structural Drift</a></strong><span>判断の来歴や前提が薄れる問題 · <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md">研究ノート原文（英語）</a></span></li>
-              <li><strong><a href="AAS_FORMATION_NOTE_JA.html">AASの形成背景</a></strong><span>なぜこの研究に取り組むのか</span></li>
-            </ul>
+            <h3>AAS / <span>Human–AI</span> Collaboration</h3>
+            <p>人間とAIが長く協働するとき、誰が何を判断したのかを後から確かめる方法を研究します。</p>
+            {% capture choices %}{% include research-paths.html series="aas" home="yes" %}{% endcapture %}{{ choices | strip_newlines }}
+            <div class="series-resources">
+              <strong>関連資料</strong>
+              <a href="AAS_FORMATION_NOTE_JA.html">AASの形成背景</a>
+              <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment">研究リポジトリ（GitHub）</a>
+            </div>
           </article>
         </div>
         <section class="smeta-jxiv-section" aria-labelledby="smeta-jxiv-title">
@@ -121,25 +125,25 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
               <span class="smeta-jxiv-tag">01 / 現実との接触</span>
               <h4>Reality Stabilizer / Contact Pressure</h4>
               <p>説明の整合性と、制度・責任・費用など現実の制約への接触を区別する。</p>
-              <div class="smeta-jxiv-links"><a href="REALITY_STABILIZER_JA.html">日本語解説</a><a href="https://doi.org/10.51094/jxiv.4696">原論文 DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="REALITY_STABILIZER_JA.html">解説</a><a href="https://doi.org/10.51094/jxiv.4696">原文・書誌情報（Jxiv DOI）↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">02 / 変化の観測</span>
               <h4>Structure-Change Sensor（SC）</h4>
               <p>長期記録から構造変化の候補を検出・保存し、後から確認できるようにする。</p>
-              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR_JA.html">日本語解説</a><a href="https://doi.org/10.51094/jxiv.6215">原論文 DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR_JA.html">解説</a><a href="https://doi.org/10.51094/jxiv.6215">原文・書誌情報（Jxiv DOI）↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">03 / 証拠の再構成</span>
               <h4>Empirical Audit Architecture（EAA）</h4>
               <p>複数AIによる証拠の再構成を、比較・追跡できる形に整理する。</p>
-              <div class="smeta-jxiv-links"><a href="EMPIRICAL_AUDIT_ARCHITECTURE_JA.html">日本語解説</a><a href="https://doi.org/10.51094/jxiv.6148">原論文 DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="EMPIRICAL_AUDIT_ARCHITECTURE_JA.html">解説</a><a href="https://doi.org/10.51094/jxiv.6148">原文・書誌情報（Jxiv DOI）↗</a></div>
             </article>
             <article class="smeta-jxiv-card">
               <span class="smeta-jxiv-tag">04 / 観測と意味の分離</span>
               <h4>SC Evidence Audit｜44ペアの証拠監査</h4>
               <p>構造変化の候補を記録する時点と、後から意味を確定する段階を区別する探索的監査。前向き検証の実証ではありません。</p>
-              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR_JA.html">SCの研究展開</a><a href="https://doi.org/10.51094/jxiv.6999">原論文 DOI ↗</a></div>
+              <div class="smeta-jxiv-links"><a href="STRUCTURE_CHANGE_SENSOR_JA.html">関連解説（SC）</a><a href="https://doi.org/10.51094/jxiv.6999">原文・書誌情報（Jxiv DOI）↗</a></div>
             </article>
           </div>
           <p class="smeta-map-caption">公開研究の書誌情報・原文は<a href="JXIV_PUBLICATIONS_JA.html">Jxiv公開研究一覧</a>からも確認できます。</p>
@@ -188,8 +192,8 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
         <p>どこから読むか迷ったら、関心に近い問いから。</p>
         <nav class="smeta-bottom-links" aria-label="読書の入口">
           <a href="WHY_THIS_ARCHIVE_EXISTS_JA.html">研究の出発点 →</a>
-          <a href="AAS_FORMATION_NOTE_JA.html">人間とAIの協働 →</a>
-          <a href="JXIV_PUBLICATIONS_JA.html">公開原論文 →</a>
+          <a href="AAS_FORMATION_NOTE_JA.html">AASの形成背景 →</a>
+          <a href="JXIV_PUBLICATIONS_JA.html">Jxiv公開研究一覧 →</a>
           <a href="smeta-note-index.html">研究者のエッセイ →</a>
         </nav>
       </div>
