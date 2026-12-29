@@ -15,6 +15,10 @@ Research tracks, publication context, source material, recommended reading paths
 
 ---
 
+{% capture sources %}{% include research-catalog.html %}{% endcapture %}{{ sources | strip_newlines }}
+
+---
+
 ## 1. Retained-Demand Audit Series
 
 ### Institutionally Connected Digital Assets / XRP as a Stress-Test Case

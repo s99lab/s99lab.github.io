@@ -69,7 +69,7 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>02 / RESEARCH</span></div>
             <h3 id="smeta-card-research">研究・論文</h3><p>2つの研究シリーズの原本と、別個にJxiv公開された4件の研究。</p>
-            <div class="smeta-card-links"><a class="smeta-card-link" href="#research-map">研究成果の全体像</a><a class="smeta-card-link" href="RESEARCH_ARCHIVE_DETAILS_JA.html">研究資料の詳細</a></div>
+            <div class="smeta-card-links"><a class="smeta-card-link" href="#research-map">研究成果の全体像</a><a class="smeta-card-link" href="RESEARCH_ARCHIVE_DETAILS_JA.html#originals">研究原文・DOI一覧</a></div>
           </article>
           <article class="smeta-card">
             <div class="smeta-card-meta"><span>03 / WRITING</span></div>
@@ -98,7 +98,7 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
             <ul class="smeta-branch-list">
               <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series">Paper 1–6：研究シリーズ原本</a></strong><span>公開アーカイブ／要約／各論文</span></li>
               <li><strong><a href="https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii">Phase II：追加研究設計</a></strong><span>運用者の在庫、費用、代替インフラ</span></li>
-              <li><strong><a href="WHAT_IS_RETAINED_DEMAND_JA.html">保持需要とは何か</a></strong><span>最初に読む短い解説</span></li>
+              <li><strong><a href="WHAT_IS_RETAINED_DEMAND_JA.html">保持需要とは何か</a></strong><span>最初に読む短い解説 · <a href="https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf">Paper 1 原文（英語PDF）</a></span></li>
             </ul>
           </article>
           <article class="smeta-branch">
@@ -106,7 +106,7 @@ description: "s99Labは研究・社会観測・技術開発・社会実装をつ
             <h3>AAS / Human–AI Collaboration</h3><p>長期協働における判断・役割・文脈・外部記録を研究する。</p>
             <ul class="smeta-branch-list">
               <li><strong><a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/tree/main/papers">AAS / Tri-Layer：Part I–IV</a></strong><span>人間・AI支援・外部記録の三層</span></li>
-              <li><strong><a href="WHAT_IS_STRUCTURAL_DRIFT_JA.html">Structural Drift</a></strong><span>判断の来歴や前提が薄れる問題</span></li>
+              <li><strong><a href="WHAT_IS_STRUCTURAL_DRIFT_JA.html">Structural Drift</a></strong><span>判断の来歴や前提が薄れる問題 · <a href="https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md">研究ノート原文（英語）</a></span></li>
               <li><strong><a href="AAS_FORMATION_NOTE_JA.html">AASの形成背景</a></strong><span>なぜこの研究に取り組むのか</span></li>
             </ul>
           </article>

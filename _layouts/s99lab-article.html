@@ -29,7 +29,7 @@
   </header>
   <main id="reading-content" class="reading-container reading-main">
     <div class="reading-kicker">{{ page.reading_category | escape }}</div>
-    <article class="reading-article">{{ content }}</article>
+    {% include research-links.html %}
     <nav class="reading-return" aria-label="{% if page.lang == 'ja' %}関連ページ{% else %}Related pages{% endif %}">
       {% if page.lang == 'ja' %}<a href="/index_ja.html">← 研究トップへ戻る</a><a href="/JXIV_PUBLICATIONS_JA.html">Jxiv公開研究</a><a href="/RESTART_HERE_JA.html">公開資料の案内</a>
       {% else %}<a href="/">← Research home</a><a href="/JXIV_PUBLICATIONS.html">Jxiv publications</a><a href="/RESTART_HERE.html">Reading guide</a>{% endif %}

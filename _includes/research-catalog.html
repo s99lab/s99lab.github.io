@@ -1,0 +1,17 @@
+{% assign locale = page.lang %}
+{% assign info = 'info_' | append: locale %}
+<section class="source-catalog" id="originals" aria-labelledby="source-title">
+  <h2 id="source-title">{% if locale == 'ja' %}研究原文・DOI一覧{% else %}Original texts &amp; DOIs{% endif %}</h2>
+  <a href="#reading-paths">{% if locale == 'ja' %}資料の解説と読む順番へ ↓{% else %}Skip to context and reading order ↓{% endif %}</a>
+  {% for group in site.data.research_sources.groups %}
+    <h3 id="sources-{{ group.id }}">{{ group[locale] | escape }}</h3>
+    <p>{{ group[info] | escape }}</p>
+    <ul>
+      {% for key in group.items %}
+        {% assign work = site.data.research_sources.sources[key] %}
+        <li><a href="{{ work.url | escape }}"><span>{{ work[locale] | escape }}</span><small>{% if work.url contains 'doi.org' %}DOI{% elsif work.url contains '.pdf' %}PDF{% else %}GitHub{% endif %}</small></a></li>
+      {% endfor %}
+    </ul>
+  {% endfor %}
+</section>
+<div id="reading-paths"></div>
