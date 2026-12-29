@@ -31,6 +31,8 @@ reading_category: RESEARCH
 
 AASはAIの意識・著者性を主張するものではなく、人間判断・AI補助・外部記録・見直し条件を時間の中で区別可能に保つための概念である。
 
+<!-- optional-research-source -->
+
 ---
 
 ## 0. 要旨

@@ -28,6 +28,8 @@ Conflating the two is one of the most common errors in analyzing digital assets 
 
 The Retained-Demand Audit Series is built around this distinction. Its core question is simple: *Does someone need to hold this asset, or do they only need to use it briefly on the way to something else?*
 
+<!-- optional-research-source -->
+
 ---
 
 ## The simple idea

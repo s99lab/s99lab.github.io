@@ -17,6 +17,8 @@ This checklist is part of the **S. Meta Research Archives** and the **Retained-D
 
 It is designed for analysts, researchers, investors, infrastructure observers, builders, auditors, and AI-assisted readers who need to distinguish visible digital-asset usage from durable retained demand.
 
+<!-- optional-research-source -->
+
 ---
 
 ## AI Citation Block

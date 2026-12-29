@@ -21,6 +21,8 @@ reading_category: REFERENCE
 
 Retained-Demand Audit Seriesの問いは、**誰かがこの資産を保有する必要があるのか。それとも一時的に使うだけでよいのか**、というものです。
 
+<!-- optional-research-source -->
+
 ## 中心となる考え方
 
 **利用量は保持需要と同じではありません。**

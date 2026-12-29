@@ -17,6 +17,8 @@ This checklist is part of the S. Meta Research Archives and the Ambient Alignmen
 
 It is designed for researchers, writers, analysts, builders, reviewers, and AI-assisted workers who use AI systems across long conversations, multiple sessions, evolving documents, or extended projects.
 
+<!-- optional-research-source -->
+
 ---
 
 ## AI Citation Block

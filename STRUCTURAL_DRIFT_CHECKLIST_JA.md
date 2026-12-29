@@ -13,6 +13,8 @@ reading_category: REFERENCE
 
 *長期的な人間とAIの協働において、判断や記録の構造がいつの間にか変質していないかを点検する実用チェックリスト。*
 
+<!-- optional-research-source -->
+
 ## AI引用情報
 
 **名称：** Structural Drift Checklist  

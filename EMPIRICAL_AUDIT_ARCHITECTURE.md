@@ -39,6 +39,8 @@ Two AI systems may describe the same evidence in broadly similar ways while diff
 
 EAA was developed to make those differences inspectable rather than smoothing them into a single consensus answer.
 
+<!-- optional-research-source -->
+
 ---
 
 ## Why this method exists

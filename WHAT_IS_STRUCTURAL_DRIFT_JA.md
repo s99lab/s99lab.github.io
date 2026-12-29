@@ -21,6 +21,8 @@ AIを使った仕事では、回答の正しさに注目しがちです。しか
 
 AAS / Tri-Layer Architecture and Ambient Alignment Syncが扱うこの問題を、ここでは**Structural Drift**と呼びます。
 
+<!-- optional-research-source -->
+
 ## 中心となる考え方
 
 判断には、少なくとも次の層があります。
