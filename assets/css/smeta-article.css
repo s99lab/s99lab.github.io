@@ -79,3 +79,19 @@ a:focus-visible{outline:3px solid #288781;outline-offset:4px}
   .research-paths,.source-nav{font-size:13px;gap:2px 12px}
   .source-nav a,.research-paths a,.catalog-jumps a{min-height:44px}
 }
+
+/* Keep the reader introduction separate from the versioned formation note. */
+.reading-main:has(.aas-example) > .reading-kicker{font-size:13px}
+.aas-preface{background:#fff;border:1px solid #dce4de;border-radius:5px;margin:0 0 22px;padding:clamp(16px,5vw,38px);line-height:1.85}
+.aas-preface a{color:#195e58;text-underline-offset:4px;font-size:14px;font-weight:650}
+#aas-why-title{margin:8px 0 14px;font-size:clamp(22px,4.1vw,32px);line-height:1.45;font-weight:750;text-wrap:balance}
+.aas-example{padding:12px 16px;border-left:3px solid #579785;background:#eff6f3}
+.aas-preface nav{display:flex;align-items:center;flex-wrap:wrap;gap:2px 22px}
+.aas-preface nav a{display:inline-flex;align-items:center;min-height:44px}
+#formation-text{scroll-margin-top:14px}
+.drift-term{white-space:nowrap;font-weight:650}
+@media(max-width:650px){
+  .research-paths:has(.aas-why){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+  .research-paths:has(.aas-why) a{border-top:1px solid #dce5df;padding:7px 0;text-wrap:balance}
+}
+.drift-name{white-space:nowrap}

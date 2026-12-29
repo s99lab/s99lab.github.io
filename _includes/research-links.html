@@ -14,7 +14,8 @@
       {% when 'WHAT_IS_RETAINED_DEMAND' %}{% include research-paths.html series="rd" current="intro" %}
       {% when 'RETAINED_DEMAND_EVIDENCE_CHECKLIST' %}{% include research-paths.html series="rd" %}
       {% when 'WHAT_IS_STRUCTURAL_DRIFT' %}{% include research-paths.html series="aas" current="intro" %}
-      {% when 'AAS_FORMATION_NOTE', 'STRUCTURAL_DRIFT_CHECKLIST' %}{% include research-paths.html series="aas" %}
+      {% when 'AAS_FORMATION_NOTE' %}{% include research-paths.html series="aas" current="formation" %}
+      {% when 'STRUCTURAL_DRIFT_CHECKLIST' %}{% include research-paths.html series="aas" %}
       {% else %}
         <nav class="research-paths" aria-label="Jxiv">
           {% if lang == 'ja' %}
@@ -25,7 +26,8 @@
         </nav>
     {% endcase %}
   {% endcapture %}
-  <article class="reading-article">{{ content | replace_first: '<!-- optional-research-source -->', reading_hint }}</article>
+  {% if topic == 'AAS_FORMATION_NOTE' %}{% include aas-preface.html %}{% endif %}
+  <article class="reading-article"{% if topic == 'AAS_FORMATION_NOTE' %} id="formation-text"{% endif %}>{{ content | replace_first: '<!-- optional-research-source -->', reading_hint }}</article>
 {% else %}
   {% capture title_end %}</h1>
     <nav class="source-nav" aria-label="{% if lang == 'ja' %}研究の読み方{% else %}Research navigation{% endif %}">

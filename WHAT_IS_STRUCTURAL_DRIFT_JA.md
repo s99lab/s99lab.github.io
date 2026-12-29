@@ -5,13 +5,15 @@ title: "Structural Drift（構造的ドリフト）とは何か"
 canonical_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html
 alternate_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html
 alternate_lang: en
-reading_category: REFERENCE
+reading_category: AASが扱う問題
 ---
-# Structural Drift（構造的ドリフト）とは何か
+<h1 id="structural-drift構造的ドリフトとは何か"><span class="drift-name">構造的ドリフト</span><wbr>とは何か</h1>
 
 **日本語版** ｜ [English](WHAT_IS_STRUCTURAL_DRIFT.html) ｜ [研究トップ](index_ja.html)
 
-長期的な人間とAIの協働で、**判断がどのように形成されたかを点検するための構造**が、時間とともに見えにくくなる現象を扱う短い解説です。
+結論は残っていても、誰がどんな前提で判断したのかが、次第に見えにくくなる。AAS研究が扱うこうした現象を<span class="drift-term">「構造的ドリフト」</span>と呼びます。
+
+<p class="aas-example">例えば、AIが提案し、人が「予算が確保できれば」と条件を付けた案が、何度か要約されるうちに「実施決定」とだけ記録されていたらどうでしょう。</p>
 
 ---
 
@@ -19,7 +21,7 @@ reading_category: REFERENCE
 
 AIを使った仕事では、回答の正しさに注目しがちです。しかし数週間、数か月にわたる協働では、結論が正しく見えていても、その前提、誰の判断だったか、不確実性、撤回条件が履歴から薄れていくことがあります。
 
-AAS / Tri-Layer Architecture and Ambient Alignment Syncが扱うこの問題を、ここでは**Structural Drift**と呼びます。
+AAS（Ambient Alignment Sync）では、人間の判断、AIの支援、外部の記録を区別し、後から判断の経緯を確かめられるようにする方法を研究しています。
 
 <!-- optional-research-source -->
 

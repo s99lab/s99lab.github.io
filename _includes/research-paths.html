@@ -20,17 +20,23 @@
   {% assign overview_id = '2-aas--tri-layer-architecture-and-ambient-alignment-sync-series' %}
   {% assign path_name = 'AAS' %}
   {% if page.lang == 'ja' %}
-    {% assign intro_text = '構造的ドリフトとは何か' %}
-    {% assign overview_text = '三層構造と全4本の読む順番' %}
+    {% assign intro_text = '誰が、なぜ決めたのかが見えにくくなる<b class="drift-term">「構造的ドリフト」</b>を、具体例で解説します。' %}
+    {% assign overview_text = '三層構造と論文4本の読む順番' %}
     {% assign papers_text = 'Part I–IV（英語PDF）・研究ノート・DOI' %}
   {% else %}
-    {% assign intro_text = 'What is structural drift?' %}
-    {% assign overview_text = 'The three layers and the reading order for Parts I–IV' %}
+    {% assign intro_text = 'How do we lose track of who decided what and why? An example of <b class="drift-term">structural drift</b>.' %}
+    {% assign overview_text = 'The three layers and the reading order for Parts I–IV' %}
     {% assign papers_text = 'Parts I–IV (PDF), research note and project DOI' %}
   {% endif %}
 {% endif %}
 <nav class="research-paths" aria-label="{{ path_name }}{% if page.lang == 'ja' %}の読み方{% else %} reading options{% endif %}">
-  <a href="{{ intro_page }}{{ suffix }}.html"{% if include.current == 'intro' %} aria-current="page"{% endif %}><strong>{% if page.lang == 'ja' %}解説{% else %}Introduction{% endif %}</strong>{% if include.home %}<span>{{ intro_text }}</span>{% endif %}</a>
+  <a href="{{ intro_page }}{{ suffix }}.html"{% if include.current == 'intro' %} aria-current="page"{% endif %}><strong>{% if include.series == 'aas' %}{% if page.lang == 'ja' %}AASが扱う問題{% else %}The problem AAS addresses{% endif %}{% elsif page.lang == 'ja' %}解説{% else %}Introduction{% endif %}</strong>{% if include.home %}<span>{{ intro_text }}</span>{% endif %}</a>
+  {% if include.series == 'aas' %}
+    <a class="aas-why" href="/AAS_FORMATION_NOTE_{% if page.lang == 'ja' %}JA{% else %}EN{% endif %}.html"{% if include.current == 'formation' %} aria-current="page"{% endif %}>
+      {% if page.lang == 'ja' %}<strong>なぜAASが必要なのか</strong>{% if include.home %}<span>AIの提案と人間の判断をどう区別するか。AASの形成背景をたどります。</span>{% endif %}
+      {% else %}<strong>Why AAS matters</strong>{% if include.home %}<span>How can we distinguish AI suggestions from human decisions? The origins of AAS.</span>{% endif %}{% endif %}
+    </a>
+  {% endif %}
   <a href="{{ archive }}#{{ overview_id }}"{% if include.current == 'overview' %} aria-current="location"{% endif %}><strong>{% if page.lang == 'ja' %}研究の全体像{% else %}Research overview{% endif %}</strong>{% if include.home %}<span>{{ overview_text }}</span>{% endif %}</a>
   <a href="{{ archive }}#sources-{{ include.series }}"{% if include.current == 'papers' %} aria-current="location"{% endif %}><strong>{% if page.lang == 'ja' %}原文・DOI一覧{% else %}Full texts &amp; DOIs{% endif %}</strong>{% if include.home %}<span>{{ papers_text }}</span>{% endif %}</a>
 </nav>
