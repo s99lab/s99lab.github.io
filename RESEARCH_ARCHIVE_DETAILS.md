@@ -21,6 +21,8 @@ Research tracks, publication context, source material, recommended reading paths
 
 ## 1. Retained-Demand Audit Series
 
+{% capture choices %}{% include research-paths.html series="rd" current="overview" %}{% endcapture %}{{ choices | strip_newlines }}
+
 ### Institutionally Connected Digital Assets / XRP as a Stress-Test Case
 
 The **Retained-Demand Audit Series** asks a narrow but important question:
@@ -121,6 +123,8 @@ It explores:
 ---
 
 ## 2. AAS / Tri-Layer Architecture and Ambient Alignment Sync Series
+
+{% capture choices %}{% include research-paths.html series="aas" current="overview" %}{% endcapture %}{{ choices | strip_newlines }}
 
 ### Long-Horizon Human-AI Interaction Framework
 

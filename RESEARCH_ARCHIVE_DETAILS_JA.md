@@ -21,6 +21,8 @@ reading_category: RESEARCH
 
 ## 1. Retained-Demand Audit Series
 
+{% capture choices %}{% include research-paths.html series="rd" current="overview" %}{% endcapture %}{{ choices | strip_newlines }}
+
 ### 制度接続型デジタル資産 / XRPを用いたストレステスト
 
 **Retained-Demand Audit Series** は、狭いが重要な問いを扱う研究アーカイブです。
@@ -123,6 +125,8 @@ Paper 6 の後、このシリーズは Phase II の運用監査層に入って�
 ---
 
 ## 2. AAS / Tri-Layer Architecture and Ambient Alignment Sync Series
+
+{% capture choices %}{% include research-paths.html series="aas" current="overview" %}{% endcapture %}{{ choices | strip_newlines }}
 
 ### 長期的人間AI協働のための枠組み
 

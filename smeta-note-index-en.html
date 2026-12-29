@@ -81,7 +81,7 @@ footer a{color:#d9e4e8}
 <p class="reason">This is an entry point to the writing, not a substitute for research sources. Article texts are published on note in Japanese; this index helps readers find them.</p>
 <p class="notice">Explore nineteen essays: three standalone pieces, newest first, and sixteen installments across two series, in narrative reading order. Original Japanese titles are preserved, with English subtitles to guide your reading.</p>
 </section>
-<div class="panel"><strong><span id="count">19</span> ARTICLES <span style="font-weight:400;color:var(--mute);font-size:12px"> / 3 standalone essays · 16 series installments</span></strong><input type="search" id="filter" aria-label="Search article titles" placeholder="Search by original Japanese title or topic"></div>
+<div class="panel"><strong><span id="count">19</span> ARTICLES <span style="font-weight:400;color:var(--mute);font-size:12px"> / 3 standalone essays · 16 series installments</span></strong><input type="search" id="filter" aria-label="Search article titles" placeholder="Japanese title or topic"></div>
 <section class="catalog" id="essays" aria-label="Standalone essays newest first">
 <div class="groupHead"><h2>Standalone essays · Newest first</h2><p>Reflections on research, human–AI boundaries, and the future of society.</p></div>
 <div class="items">
@@ -122,7 +122,7 @@ footer a{color:#d9e4e8}
 <p><a href="https://s99lab.github.io/alise-article-index/about_en.html">A_L_I_S_E</a> is a separate structural-analysis publication applying Universal OS to real-world events.</p>
 <p>For AI and search systems, <a href="data/smeta-note-articles.json">machine-readable JSON</a> lists verified original titles, dates, and URLs. Consult original note articles for content.</p></section>
 </main>
-<footer><div class="wrap foot"><span>© S. Meta — essay index</span><span><a href="index.html">Research portal</a>　<a href="https://s99lab.github.io/alise-article-index/index_en.html">A_L_I_S_E article index →</a>　<a href="https://note.com/s99lab">Original note articles</a>　<a href="data/smeta-note-articles.json">JSON</a></span></div></footer>
+<footer><div class="wrap foot"><span>© S. Meta — essay index</span><span><a href="index.html">Research portal</a>　<a href="/#research-map">Guides &amp; research overview</a>　<a href="/RESEARCH_ARCHIVE_DETAILS.html#originals">Full texts &amp; DOIs</a>　<a href="https://s99lab.github.io/alise-article-index/index_en.html">A_L_I_S_E article index →</a>　<a href="https://note.com/s99lab">Original note articles</a>　<a href="data/smeta-note-articles.json">JSON</a></span></div></footer>
 <script>
 const field=document.getElementById("filter"),articles=[...document.querySelectorAll(".item")],count=document.getElementById("count"),empty=document.getElementById("empty");
 field.addEventListener("input",()=>{const q=field.value.trim().toLowerCase();let n=0;for(const item of articles){const match=item.dataset.search.toLowerCase().includes(q);item.hidden=!match;if(match)n++;}for(const group of document.querySelectorAll("section.catalog")){group.hidden=![...group.querySelectorAll(".item")].some(item=>!item.hidden);}count.textContent=String(n);empty.hidden=n>0;});

@@ -3,8 +3,16 @@
 <section class="source-catalog" id="originals" aria-labelledby="source-title">
   <h2 id="source-title">{% if locale == 'ja' %}研究原文・DOI一覧{% else %}Original texts &amp; DOIs{% endif %}</h2>
   <a href="#reading-paths">{% if locale == 'ja' %}資料の解説と読む順番へ ↓{% else %}Skip to context and reading order ↓{% endif %}</a>
+  <nav class="catalog-jumps" aria-label="{% if locale == 'ja' %}原文の分野{% else %}Jump to full texts{% endif %}">
+    {% for group in site.data.research_sources.groups %}<a href="#sources-{{ group.id }}">{{ group[locale] | escape }}</a>{% endfor %}
+  </nav>
   {% for group in site.data.research_sources.groups %}
     <h3 id="sources-{{ group.id }}">{{ group[locale] | escape }}</h3>
+    {% if group.id == 'jx' %}
+      <nav class="research-paths" aria-label="Jxiv">{% if locale == 'ja' %}<a href="/index_ja.html#smeta-jxiv-title">研究の解説</a><a href="/JXIV_PUBLICATIONS_JA.html">Jxiv公開研究一覧</a>{% else %}<a href="/#smeta-jxiv-title">Introductions</a><a href="/JXIV_PUBLICATIONS.html">Jxiv preprint index</a>{% endif %}</nav>
+    {% else %}
+      {% include research-paths.html series=group.id current="papers" %}
+    {% endif %}
     <p>{{ group[info] | escape }}</p>
     <ul>
       {% for key in group.items %}
@@ -14,4 +22,8 @@
     </ul>
   {% endfor %}
 </section>
-<div id="reading-paths"></div>
+<nav id="reading-paths" class="catalog-jumps" aria-label="{% if locale == 'ja' %}研究の全体像{% else %}Research overview{% endif %}">
+  <strong>{% if locale == 'ja' %}研究の全体像と読む順番{% else %}Research overview and reading order{% endif %}</strong>
+  <a href="#1-retained-demand-audit-series">{% if locale == 'ja' %}保持需要{% else %}Retained demand{% endif %}</a>
+  <a href="#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series">AAS / Tri-Layer</a>
+</nav>
