@@ -6,12 +6,12 @@
   {% assign overview_id = '1-retained-demand-audit-series' %}
   {% if page.lang == 'ja' %}
     {% assign path_name = '保持需要' %}
-    {% assign intro_text = '保持需要とは何か' %}
+    {% assign intro_text = 'デジタル資産が広く使われるようになると、その資産を保有する需要も増えるのでしょうか。具体例で解説します。' %}
     {% assign overview_text = '全6本の関係と読む順番' %}
     {% assign papers_text = 'Paper 1–6（英語PDF）・シリーズDOI' %}
   {% else %}
     {% assign path_name = 'Retained demand' %}
-    {% assign intro_text = 'What is retained demand?' %}
+    {% assign intro_text = 'Does wider use of a digital asset also increase demand to hold it? We explain with a simple example.' %}
     {% assign overview_text = 'How the six papers fit together and where to start' %}
     {% assign papers_text = 'Papers 1–6 (PDF) and series DOI' %}
   {% endif %}
@@ -30,7 +30,7 @@
   {% endif %}
 {% endif %}
 <nav class="research-paths" aria-label="{{ path_name }}{% if page.lang == 'ja' %}の読み方{% else %} reading options{% endif %}">
-  <a href="{{ intro_page }}{{ suffix }}.html"{% if include.current == 'intro' %} aria-current="page"{% endif %}><strong>{% if include.series == 'aas' %}{% if page.lang == 'ja' %}AASが扱う問題{% else %}The problem AAS addresses{% endif %}{% elsif page.lang == 'ja' %}解説{% else %}Introduction{% endif %}</strong>{% if include.home %}<span>{{ intro_text }}</span>{% endif %}</a>
+  <a href="{{ intro_page }}{{ suffix }}.html"{% if include.current == 'intro' %} aria-current="page"{% endif %}><strong>{% if include.series == 'aas' %}{% if page.lang == 'ja' %}AASが扱う問題{% else %}The problem AAS addresses{% endif %}{% elsif page.lang == 'ja' %}保持需要研究が扱う問題{% else %}The problem the Retained-Demand Audit addresses{% endif %}</strong>{% if include.home %}<span>{{ intro_text }}</span>{% endif %}</a>
   {% if include.series == 'aas' %}
     <a class="aas-why" href="/AAS_FORMATION_NOTE_{% if page.lang == 'ja' %}JA{% else %}EN{% endif %}.html"{% if include.current == 'formation' %} aria-current="page"{% endif %}>
       {% if page.lang == 'ja' %}<strong>なぜAASが必要なのか</strong>{% if include.home %}<span>AIの提案と人間の判断をどう区別するか。AASの形成背景をたどります。</span>{% endif %}
