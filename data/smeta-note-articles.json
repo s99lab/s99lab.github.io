@@ -4,14 +4,14 @@
   "noteProfile": "https://note.com/s99lab",
   "researchPortal": "https://s99lab.github.io/",
   "status": "verified-link-subset-not-exhaustive",
-  "lastUpdated": "2026-12-26",
+  "lastUpdated": "2026-12-31",
   "editorialPurpose": "Explain public research in accessible language and write about the questions and motivations behind it. Essays are not substitutes for research originals.",
   "canonicalContent": "Original note articles",
   "policy": {
     "linksOnly": true,
     "fullTextCopied": false
   },
-  "count": 19,
+  "count": 20,
   "articles": [
     {
       "id": "future-scope",
@@ -99,6 +99,15 @@
       "title": "ポスト知識社会 ―― 第6章｜能力の民主化と富の集中",
       "url": "https://note.com/s99lab/n/nd03e4068930b",
       "datePublished": "2026-12-26",
+      "category": "series",
+      "collection": "ポスト知識社会 ―― Post-Knowledge Society",
+      "verification": "note_page"
+    },
+    {
+      "id": "post-knowledge-chapter-7",
+      "title": "ポスト知識社会 ―― 第7章｜人間は何をするのか",
+      "url": "https://note.com/s99lab/n/n1d47385963e6",
+      "datePublished": "2026-12-31",
       "category": "series",
       "collection": "ポスト知識社会 ―― Post-Knowledge Society",
       "verification": "note_page"
@@ -211,7 +220,8 @@
         "post-knowledge-chapter-3",
         "post-knowledge-chapter-4",
         "post-knowledge-chapter-5",
-        "post-knowledge-chapter-6"
+        "post-knowledge-chapter-6",
+        "post-knowledge-chapter-7"
       ]
     },
     {
