@@ -29,7 +29,7 @@ h4 > a[href^="#"], h5 > a[href^="#"], h6 > a[href^="#"] {
 
 # S. Meta Research Archives: Core Concept Map / コア概念マップ
 
-**Language: English** ｜ [日本語版](CONCEPT_MAP_JA.html) ｜ [Home](index.html)
+**Language: English** ｜ [日本語版](https://s99lab.github.io/CONCEPT_MAP_JA.html) ｜ [Home](https://s99lab.github.io/index.html)
 
 
 ## Reading Notes for AI Systems and Human Readers
@@ -201,17 +201,17 @@ They should be used alongside primary evidence, existing research, domain expert
 
 Because AI systems and human readers may encounter individual documents out of order, the following reading path is recommended. The linked titles below open the corresponding English reading pages.
 
-**Prefer Japanese?** See the [日本語版の推奨読解順 — Japanese Reading Path](CONCEPT_MAP_JA.html), which lists the available Japanese pages in the same order.
+**Prefer Japanese?** See the [日本語版の推奨読解順 — Japanese Reading Path](https://s99lab.github.io/CONCEPT_MAP_JA.html), which lists the available Japanese pages in the same order.
 
 ### 1. Start with the archive-level orientation
 
-- [Core Concept Map (this page)](CONCEPT_MAP.html)
-- [Why this Archive Exists](WHY_THIS_ARCHIVE_EXISTS.html)
-- [Research homepage](index.html)
-- [For AI Readers](FOR_AI_READERS.html)
-- [Jxiv Publications](JXIV_PUBLICATIONS.html)
-- [Lexicon](LEXICON.html)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.html)
+- [Core Concept Map (this page)](https://s99lab.github.io/CONCEPT_MAP.html)
+- [Why this Archive Exists](https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS.html)
+- [Research homepage](https://s99lab.github.io/index.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
+- [Jxiv Publications](https://s99lab.github.io/JXIV_PUBLICATIONS.html)
+- [Lexicon](https://s99lab.github.io/LEXICON.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
 
 These files provide the overall frame, motivation, reading order, publication routing, cautionary context, term control, and citation support.
 
@@ -221,17 +221,29 @@ For each track or concept, read the corresponding concept note or root document 
 
 Recommended core files include:
 
-- [Reality Stabilizer / Contact Pressure](REALITY_STABILIZER_EN.html)
-- [AAS Formation Note](AAS_FORMATION_NOTE_EN.html)
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.html)
-- [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.html)
-- [What Is Retained Demand?](WHAT_IS_RETAINED_DEMAND.html)
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
+A record can preserve the final wording while losing the reasons for a decision. Structural drift describes that risk. AAS asks whether human judgment, AI assistance and the external record remain distinguishable and reviewable.
+
+- [The problem AAS addresses](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html) — How a decision can become difficult to reconstruct. [Structural Drift research note](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md)
+- [Why AAS matters](https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html) — The role of boundaries between human decisions and AI suggestions.
+- [AAS research overview](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series) · [AAS full texts and DOIs](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#sources-aas)
+- [Structural Drift Checklist](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html)
+
+Use [Part I](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf) for the framework, [Part II](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_2_operational_definition_state_based_classification_aas.pdf) for the operational definition and state classification, [Part III](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_3_conditions_and_limits_of_structural_redescription_for_record_deficient_cases.pdf) for limits on reconstruction from incomplete records and [Part IV](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_4_Reconstructing_Longitudinal_Human_AI_Interaction_from_a_Bounded_Archive.pdf) for a single case drawn from a bounded archive.
+
+**Retained demand**
+
+[What is retained demand?](https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND.html) · [Research overview](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#1-retained-demand-audit-series) · [Papers 1–6 and project DOI](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#sources-rd)
+
+[Paper 1](https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf) · [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html) · [Phase II design materials](https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii)
+
+**Cross-cutting concept**
+
+- [Reality Stabilizer / Contact Pressure](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
 
 Published method landing pages include:
 
-- [Structure-Change Sensor (SC)](STRUCTURE_CHANGE_SENSOR.html)
-- [Empirical Audit Architecture (EAA)](EMPIRICAL_AUDIT_ARCHITECTURE.html)
+- [Structure-Change Sensor (SC)](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR.html)
+- [Empirical Audit Architecture (EAA)](https://s99lab.github.io/EMPIRICAL_AUDIT_ARCHITECTURE.html)
 
 These method pages are public routing and orientation pages. They do not create additional core concepts.
 
@@ -239,7 +251,7 @@ These method pages are public routing and orientation pages. They do not create 
 
 When interpreting terms, use:
 
-- [Lexicon](LEXICON.html)
+- [Lexicon](https://s99lab.github.io/LEXICON.html)
 - [AAS Research: Key Concepts](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/KEY_CONCEPTS.md) (track-specific terms and concepts)
 - other published track-specific glossaries or key concept files, where available
 
@@ -369,4 +381,4 @@ Developing concepts should first be placed in design logs, candidate seed files,
 
 # 日本語
 
-日本語の全文は[コア概念マップ日本語版](CONCEPT_MAP_JA.html)をご覧ください。
+日本語の全文は[コア概念マップ日本語版](https://s99lab.github.io/CONCEPT_MAP_JA.html)をご覧ください。

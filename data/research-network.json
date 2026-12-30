@@ -33,10 +33,15 @@
     "ja": "https://s99lab.github.io/RESTART_HERE_JA.html"
   },
   "source_priority": {
-    "research_claims": "Read the original DOI-linked Jxiv publication, including its methods and limitations.",
+    "research_claims": "For a Jxiv preprint, read its DOI-linked paper, methods and limitations. For a series claim, use the relevant original paper or research note in that track.",
     "archive_claims": "Read the relevant full research-track repository papers and dated source files.",
     "article_claims": "Read the original note article URL; indexes are navigational, not full texts.",
-    "orientation": "Use the portal, concept map and this manifest to navigate; do not treat summaries as validation."
+    "orientation": "Use the portal, concept map and this manifest to navigate; do not treat summaries as validation.",
+    "research_claims_ja": "Jxivの研究は各DOIから原論文・方法・限界を確認する。研究シリーズの主張は該当する論文または研究ノートで確認する。",
+    "project_doi": {
+      "en": "A project DOI identifies an archive. Cite the specific document for a claim.",
+      "ja": "プロジェクトDOIは保存先を識別する。個別の主張には該当文書を引用する。"
+    }
   },
   "public_categories": [
     {
@@ -152,7 +157,94 @@
       "preservation_archive_ids": [
         "retained_demand",
         "retained_demand_phase_ii"
-      ]
+      ],
+      "reading_paths": {
+        "explainer": {
+          "en": "https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND.html",
+          "ja": "https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND_JA.html"
+        },
+        "overview": {
+          "en": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#1-retained-demand-audit-series",
+          "ja": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#1-retained-demand-audit-series"
+        },
+        "originals": {
+          "en": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#sources-rd",
+          "ja": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#sources-rd"
+        }
+      },
+      "primary_sources": [
+        {
+          "id": "rd_paper_1",
+          "role": "working_paper",
+          "language": "en",
+          "label": {
+            "en": "Paper 1 · From Usage to Retained Demand",
+            "ja": "Paper 1 · 利用から保持需要へ"
+          },
+          "url": "https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf"
+        },
+        {
+          "id": "rd_paper_2",
+          "role": "working_paper",
+          "language": "en",
+          "label": {
+            "en": "Paper 2 · Expansion Is Not Closure",
+            "ja": "Paper 2 · インフラの拡大と決済の完結"
+          },
+          "url": "https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_2_Expansion_Is_Not_Closure_v2_0.pdf"
+        },
+        {
+          "id": "rd_paper_3",
+          "role": "working_paper",
+          "language": "en",
+          "label": {
+            "en": "Paper 3 · From Retained Demand to Required Liquidity Density",
+            "ja": "Paper 3 · 保持需要と必要な流動性密度"
+          },
+          "url": "https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_3_From_Retained_Demand_to_Required_Liquidity_Density_v2_0.pdf"
+        },
+        {
+          "id": "rd_paper_4",
+          "role": "working_paper",
+          "language": "en",
+          "label": {
+            "en": "Paper 4 · Compression, Bypass, and Amplification",
+            "ja": "Paper 4 · 圧縮・迂回・増幅"
+          },
+          "url": "https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_4_Compression_Bypass_and_Amplification_v2_0.pdf"
+        },
+        {
+          "id": "rd_paper_5",
+          "role": "working_paper",
+          "language": "en",
+          "label": {
+            "en": "Paper 5 · Evidence Before Sizing",
+            "ja": "Paper 5 · 規模の推定に先立つ証拠の点検"
+          },
+          "url": "https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_5_Evidence_Before_Sizing_v2_0.pdf"
+        },
+        {
+          "id": "rd_paper_6",
+          "role": "working_paper",
+          "language": "en",
+          "label": {
+            "en": "Paper 6 · After User Abstraction",
+            "ja": "Paper 6 · 利用者から見えなくなった後の保持需要"
+          },
+          "url": "https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_6_After_User_Abstraction_v5_0.pdf"
+        }
+      ],
+      "companion_materials": [
+        {
+          "id": "retained_demand_phase_ii",
+          "role": "research_design",
+          "url": "https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii"
+        }
+      ],
+      "citation_guidance": {
+        "en": "Start with Paper 1 for the framework. Cite the relevant paper from Papers 1–6. Phase II contains companion materials for applying the framework.",
+        "ja": "枠組みはPaper 1、個別の主張はPaper 1〜6の該当原文を参照する。Phase IIは枠組みを適用するための研究設計資料。"
+      }
     },
     {
       "id": "aas",
@@ -166,7 +258,89 @@
       "publication_context": "GitHub/OSF research series; no published Jxiv AAS paper is claimed",
       "preservation_archive_ids": [
         "aas"
-      ]
+      ],
+      "reading_paths": {
+        "problem": {
+          "en": "https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html",
+          "ja": "https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html"
+        },
+        "motivation": {
+          "en": "https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html",
+          "ja": "https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html"
+        },
+        "overview": {
+          "en": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series",
+          "ja": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series"
+        },
+        "originals": {
+          "en": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#sources-aas",
+          "ja": "https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#sources-aas"
+        }
+      },
+      "primary_sources": [
+        {
+          "id": "structural_drift",
+          "role": "research_note",
+          "title": "Structural Drift in AI-Assisted Knowledge Work: A Research Note on Workflow Reviewability and Audit Continuity",
+          "language": "en",
+          "url": "https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md",
+          "pdf": "https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.pdf"
+        },
+        {
+          "id": "aas_formation_note",
+          "role": "motivation",
+          "title": "AAS Formation Note",
+          "version": "v0.2.3",
+          "urls": {
+            "en": "https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html",
+            "ja": "https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html"
+          }
+        },
+        {
+          "id": "aas_part_1",
+          "role": "framework",
+          "language": "en",
+          "label": {
+            "en": "Part I · Tri-Layer Architecture and Ambient Alignment Sync",
+            "ja": "Part I · 三層構造とAASの基本枠組み"
+          },
+          "url": "https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf"
+        },
+        {
+          "id": "aas_part_2",
+          "role": "operational_definition_and_state_classification",
+          "language": "en",
+          "label": {
+            "en": "Part II · Operational definition and classification of AAS",
+            "ja": "Part II · AASの操作的定義と状態分類"
+          },
+          "url": "https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_2_operational_definition_state_based_classification_aas.pdf"
+        },
+        {
+          "id": "aas_part_3",
+          "role": "limits_of_reconstruction",
+          "language": "en",
+          "label": {
+            "en": "Part III · Limits of reconstruction from incomplete records",
+            "ja": "Part III · 記録が不完全な場合の再記述の限界"
+          },
+          "url": "https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_3_conditions_and_limits_of_structural_redescription_for_record_deficient_cases.pdf"
+        },
+        {
+          "id": "aas_part_4",
+          "role": "single_case_extension",
+          "language": "en",
+          "label": {
+            "en": "Part IV · Reconstructing a long-term human–AI interaction",
+            "ja": "Part IV · 長期的な人間とAIの対話を再構成する事例研究"
+          },
+          "url": "https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_4_Reconstructing_Longitudinal_Human_AI_Interaction_from_a_Bounded_Archive.pdf"
+        }
+      ],
+      "citation_guidance": {
+        "en": "Structural drift concerns whether a decision can be reconstructed. AAS concerns whether roles and their boundaries remain reviewable. Cite the formation note for motivation, Part I for the framework and Part II for classification. Parts I–III form the core. Part IV extends it to a single case.",
+        "ja": "構造的ドリフトは判断形成をたどれなくなる問題を扱い、AASは役割の境界を点検できる状態を扱う。形成背景には形成ノート、枠組みにはPart I、状態分類にはPart IIを引用する。Part I〜IIIが本編、Part IVは単一事例への拡張研究。"
+      }
     }
   ],
   "cross_cutting_concepts": [
@@ -307,6 +481,16 @@
       "source": "sc_evidence_audit",
       "target": "sc",
       "type": "separate_exploratory_retrospective_audit_of_candidate_records_not_revision_or_validation"
+    },
+    {
+      "source": "structural_drift",
+      "target": "aas",
+      "type": "related_problem"
+    },
+    {
+      "source": "aas_formation_note",
+      "target": "aas",
+      "type": "explains_motivation"
     }
   ],
   "editorial_indexes": [
@@ -355,6 +539,14 @@
     "ai_readers": {
       "en": "https://s99lab.github.io/FOR_AI_READERS.html",
       "ja": "https://s99lab.github.io/FOR_AI_READERS_JA.html"
+    },
+    "lexicon": {
+      "en": "https://s99lab.github.io/LEXICON.html",
+      "ja": "https://s99lab.github.io/LEXICON_JA.html"
+    },
+    "citation_blocks": {
+      "en": "https://s99lab.github.io/AI_CITATION_BLOCKS.html",
+      "ja": "https://s99lab.github.io/AI_CITATION_BLOCKS_JA.html"
     }
   },
   "cautions": [
@@ -409,5 +601,6 @@
       "osf": "Research preservation and materials; not additional Jxiv publications",
       "orcid": "Individual author identity; not institutional affiliation or endorsement"
     }
-  }
+  },
+  "reading_paths_updated": "2026-12-30"
 }
