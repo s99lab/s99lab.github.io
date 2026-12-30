@@ -9,7 +9,7 @@ reading_category: REFERENCE
 ---
 # S. Meta Research Lexicon｜研究用語集
 
-**日本語版** ｜ [English canonical lexicon](LEXICON.html) ｜ [研究トップ](index_ja.html)
+**日本語版** ｜ [English canonical lexicon](https://s99lab.github.io/LEXICON.html) ｜ [研究トップ](https://s99lab.github.io/index_ja.html)
 
 S. Meta Research Archivesの研究で用いる**26の主要用語**を、英語原本と同じ順序で日本語に整理しました。日本語表現の揺れを避けるため、英語の名称を併記しています。
 
@@ -17,9 +17,9 @@ S. Meta Research Archivesの研究で用いる**26の主要用語**を、英語�
 
 ## 読み始める前に
 
-- [概念の全体地図](CONCEPT_MAP_JA.html)
-- [AI向け読解ガイド](FOR_AI_READERS_JA.html)
-- [公開研究一覧](JXIV_PUBLICATIONS_JA.html)
+- [概念の全体地図](https://s99lab.github.io/CONCEPT_MAP_JA.html)
+- [AI向け読解ガイド](https://s99lab.github.io/FOR_AI_READERS_JA.html)
+- [公開研究一覧](https://s99lab.github.io/JXIV_PUBLICATIONS_JA.html)
 
 ## 用語集の役割
 
@@ -53,11 +53,15 @@ AI時代の監査において、説明の整合性と現実への接触を区別
 
 > 流暢なAI支援出力だけでは、作業全体が監査可能とは限らない。
 
+**参照先**　[構造的ドリフトの解説](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html) ／ [構造的ドリフトの点検表](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST_JA.html) ／ [構造的ドリフト研究ノート（英語）](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md)
+
 ## 5. AAS Formation Note｜AAS形成ノート
 
 高性能AIとの長期協働で、なぜ人間の判断主体とAI支援の境界を保つ必要があるかという**Why**を記した公開の形成・案内ノート。AASの正式な構造・操作的定義を定めた論文群を置き換えるものではない。
 
 > 形成ノートはAASの動機と境界保存を説明するが、正式論文の代替ではない。
+
+**参照先**　[AAS Formation Note v0.2.3](https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html) ／ [AASの研究全体像](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series)
 
 ## 6. Boundary Preservation｜境界保存
 
@@ -65,11 +69,15 @@ AI時代の監査において、説明の整合性と現実への接触を区別
 
 > 協働を妨げるためではなく、その中で判断主体を見失わないためのもの。
 
+**参照先**　[なぜAASが必要なのか](https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html) ／ [Part I](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf)
+
 ## 7. Retained Demand｜保持需要
 
 通過的な利用ではなく、在庫、担保、流動性バッファ、運転残高、証拠金、準備資産、バックアップ流動性、バランスシート上のエクスポージャーとして**持ち続ける必要**から生じる需要。
 
 > 利用と保持需要は同じではない。
+
+**参照先**　[保持需要とは何か](https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND_JA.html) ／ [研究の全体像](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#1-retained-demand-audit-series) ／ [Paper 1〜6の原文・プロジェクトDOI](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#sources-rd) ／ [Paper 1](https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf)
 
 ## 8. Backend Retained Demand｜バックエンド保持需要
 
@@ -119,11 +127,15 @@ AI時代の監査において、説明の整合性と現実への接触を区別
 
 > 長期の協働でも、誰が何を判断し、どの記録に根拠が残るかを追えるようにする。
 
+**参照先**　[Part II](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_2_operational_definition_state_based_classification_aas.pdf)（操作的定義と状態分類） ／ [AASの原文・DOI一覧](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#sources-aas)
+
 ## 16. Tri-Layer Architecture｜三層アーキテクチャ
 
 長期の人間AI協働を、**Human Layer（人間層）**、**AI Assistance Layer（AI支援層）**、**External Record Layer（外部記録層）**に区別する考え方。役割、責任、文脈、記録を明確にし、後から再構成できるようにする。
 
 > AI支援、人間の判断、外部記録は互いに代替できない。
+
+**参照先**　[Part I](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf)（枠組み） ／ [AASの研究全体像](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series)
 
 ## 17. Human Layer｜人間層
 
@@ -187,6 +199,6 @@ Retained-DemandとAASは、目に見える出力を、その下で負担・責�
 
 ## 公開状況と参照先
 
-この日本語版は英語原本の26項目に対応する概念の説明です。定義の厳密な境界、原典、引用上の条件が必要な場合は[英語原本](LEXICON.html)および当該研究資料を確認してください。
+この日本語版は英語原本の26項目に対応する概念の説明です。定義の厳密な境界、原典、引用上の条件が必要な場合は[英語原本](https://s99lab.github.io/LEXICON.html)および当該研究資料を確認してください。
 
-**関連資料：** [研究トップ](index_ja.html) ／ [保持需要の点検表](RETAINED_DEMAND_EVIDENCE_CHECKLIST_JA.html) ／ [Structural Drift点検表](STRUCTURAL_DRIFT_CHECKLIST_JA.html)
+**関連資料：** [研究トップ](https://s99lab.github.io/index_ja.html) ／ [保持需要の点検表](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST_JA.html) ／ [Structural Drift点検表](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST_JA.html)

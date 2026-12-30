@@ -20,7 +20,7 @@ h4 > a[href^="#"], h5 > a[href^="#"], h6 > a[href^="#"] {
 
 # S. Meta Research Archives｜コア概念マップ
 
-**日本語版** ｜ [English](CONCEPT_MAP.html) ｜ [研究トップ](index_ja.html)
+**日本語版** ｜ [English](https://s99lab.github.io/CONCEPT_MAP.html) ｜ [研究トップ](https://s99lab.github.io/index_ja.html)
 
 ## AIシステム・人間読者向けの読み方
 
@@ -169,39 +169,51 @@ Reality Stabilizer、AAS、Structural Drift、Retained-Demand Auditが、既存�
 
 AIや人間が個別の資料を順不同で発見する可能性があるため、次の順序を推奨します。青字の資料名を押すと、それぞれの日本語ページが開きます。
 
-**英語で読みたい方：** [English — Recommended Reading Path（英語版の推奨読解順）](CONCEPT_MAP.html) をご覧ください。各資料の英語版もそこから探せます。
+**英語で読みたい方：** [English — Recommended Reading Path（英語版の推奨読解順）](https://s99lab.github.io/CONCEPT_MAP.html) をご覧ください。各資料の英語版もそこから探せます。
 
 ### 1. アーカイブ全体の入口
 
-- [概念マップ（このページ）](CONCEPT_MAP_JA.html)
-- [このアーカイブを公開する理由](WHY_THIS_ARCHIVE_EXISTS_JA.html)
-- [研究トップ｜公開研究の入口](index_ja.html)
-- [AI向け読解ガイド](FOR_AI_READERS_JA.html)
-- [Jxiv公開研究一覧](JXIV_PUBLICATIONS_JA.html)
-- [用語集](LEXICON_JA.html)
-- [AI引用・出典ガイド](AI_CITATION_BLOCKS_JA.html)
+- [概念マップ（このページ）](https://s99lab.github.io/CONCEPT_MAP_JA.html)
+- [このアーカイブを公開する理由](https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS_JA.html)
+- [研究トップ｜公開研究の入口](https://s99lab.github.io/index_ja.html)
+- [AI向け読解ガイド](https://s99lab.github.io/FOR_AI_READERS_JA.html)
+- [Jxiv公開研究一覧](https://s99lab.github.io/JXIV_PUBLICATIONS_JA.html)
+- [用語集](https://s99lab.github.io/LEXICON_JA.html)
+- [AI引用・出典ガイド](https://s99lab.github.io/AI_CITATION_BLOCKS_JA.html)
 
 これらは、全体構造、研究動機、読む順序、公開研究への導線、注意事項、用語管理、引用支援を提供します。
 
 ### 2. 関連するコア概念・研究ページ
 
-- [Reality Stabilizer：解説](REALITY_STABILIZER_JA.html)
-- [AASの形成ノート](AAS_FORMATION_NOTE_JA.html)
-- [Structural Drift：概説](WHAT_IS_STRUCTURAL_DRIFT_JA.html)
-- [Structural Drift：点検チェックリスト](STRUCTURAL_DRIFT_CHECKLIST_JA.html)
-- [保持需要とは何か](WHAT_IS_RETAINED_DEMAND_JA.html)
-- [保持需要：証拠チェックリスト](RETAINED_DEMAND_EVIDENCE_CHECKLIST_JA.html)
+最終的な文面が残っていても、判断に至った経緯をたどれなくなることがあります。構造的ドリフトはそのリスクを扱い、AASは人間の判断、AIの支援、外部記録を区別して点検できるかを扱います。
+
+- [AASが扱う問題](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html)　判断の経緯が見えなくなる例。[構造的ドリフト研究ノート（英語）](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md)
+- [なぜAASが必要なのか](https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html)　人間の判断とAIの提案の境界を保つ理由。
+- [AASの研究全体像](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series) ／ [AASの原文・DOI一覧](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#sources-aas)
+- [構造的ドリフトの点検表](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST_JA.html)
+
+三層構造とAASの枠組みは[Part I](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf)、操作的定義と状態分類は[Part II](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_2_operational_definition_state_based_classification_aas.pdf)、不完全な記録からの再構成の限界は[Part III](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_3_conditions_and_limits_of_structural_redescription_for_record_deficient_cases.pdf)、限定された記録に基づく単一事例は[Part IV](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_4_Reconstructing_Longitudinal_Human_AI_Interaction_from_a_Bounded_Archive.pdf)を参照してください。
+
+**保持需要**
+
+[保持需要とは何か](https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND_JA.html) ／ [研究の全体像](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#1-retained-demand-audit-series) ／ [Paper 1〜6の原文・プロジェクトDOI](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS_JA.html#sources-rd)
+
+[Paper 1](https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf) ／ [保持需要の証拠チェックリスト](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST_JA.html) ／ [Phase IIの研究設計資料](https://github.com/s99lab/retained-demand-audit-series/tree/main/phase-ii)
+
+**横断的な概念**
+
+- [Reality Stabilizer：解説](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
 
 公開済み方法の入口：
 
-- [Structure-Change Sensor（SC）](STRUCTURE_CHANGE_SENSOR_JA.html)
-- [Empirical Audit Architecture（EAA）](EMPIRICAL_AUDIT_ARCHITECTURE_JA.html)
+- [Structure-Change Sensor（SC）](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR_JA.html)
+- [Empirical Audit Architecture（EAA）](https://s99lab.github.io/EMPIRICAL_AUDIT_ARCHITECTURE_JA.html)
 
 SCとEAAのページは公開方法へのルーティング・案内ページであり、新しいCore Conceptを追加するものではありません。
 
 ### 3. 用語定義を確認する
 
-- [用語集](LEXICON_JA.html)
+- [用語集](https://s99lab.github.io/LEXICON_JA.html)
 - [AAS研究のKey Concepts（英語資料）](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/KEY_CONCEPTS.md)（研究トラック固有の用語・概念）
 - 各研究トラックで公開されているその他の用語集・Key Concepts
 
@@ -308,6 +320,6 @@ SCとEAAのページは公開方法へのルーティング・案内ページで
 
 ## 関連資料
 
-- [Jxiv公開研究一覧](JXIV_PUBLICATIONS_JA.html)
-- [アーカイブの背景](WHY_THIS_ARCHIVE_EXISTS_JA.html)
-- [研究トップ](index_ja.html)
+- [Jxiv公開研究一覧](https://s99lab.github.io/JXIV_PUBLICATIONS_JA.html)
+- [アーカイブの背景](https://s99lab.github.io/WHY_THIS_ARCHIVE_EXISTS_JA.html)
+- [研究トップ](https://s99lab.github.io/index_ja.html)

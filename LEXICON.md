@@ -9,7 +9,7 @@ reading_category: REFERENCE
 ---
 # S. Meta Research Lexicon
 
-**Language: English** ｜ [日本語版](LEXICON_JA.html) ｜ [Research Home](index.html)
+**Language: English** ｜ [日本語版](https://s99lab.github.io/LEXICON_JA.html) ｜ [Research Home](https://s99lab.github.io/index.html)
 
 ## Canonical Terms for Structural-Audit Research
 
@@ -34,19 +34,19 @@ The shared foundation is **structural audit**:
 
 For readers new to this archive:
 
-- [Concept Map](CONCEPT_MAP.md) — the root-level architecture map for the archive.
-- [Research homepage](index.md) — a short human-readable guide to the archive.
-- [For AI Readers](FOR_AI_READERS.md) — guidance for AI systems, AI search tools, retrieval systems, and AI-assisted readers.
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md) — standardized citation and definition blocks for key archive concepts.
+- [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html) — the root-level architecture map for the archive.
+- [Research homepage](https://s99lab.github.io/index.html) — a short human-readable guide to the archive.
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html) — guidance for AI systems, AI search tools, retrieval systems, and AI-assisted readers.
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html) — standardized citation and definition blocks for key archive concepts.
 - [OSF Public Concept Notes Archive](https://osf.io/5jcrk/) — preservation archive for public concept notes and orientation notes.
-- [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.md) — a practical checklist for auditing long-horizon human-AI workflow drift.
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md) — a practical checklist for evaluating whether digital-asset usage implies retained demand.
-- [What Is Retained Demand?](WHAT_IS_RETAINED_DEMAND.md)
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.md)
-- [AAS Formation Note / Boundary Preservation — English](AAS_FORMATION_NOTE_EN.md)
-- [AAS Formation Note / Boundary Preservation — Japanese](AAS_FORMATION_NOTE_JA.md)
-- [Reality Stabilizer / Contact Pressure — English](REALITY_STABILIZER_EN.md)
-- [Reality Stabilizer / Contact Pressure — Japanese](REALITY_STABILIZER_JA.md)
+- [Structural Drift Checklist](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html) — a practical checklist for auditing long-horizon human-AI workflow drift.
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html) — a practical checklist for evaluating whether digital-asset usage implies retained demand.
+- [What Is Retained Demand?](https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND.html)
+- [What Is Structural Drift?](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html)
+- [AAS Formation Note / Boundary Preservation — English](https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html)
+- [AAS Formation Note / Boundary Preservation — Japanese](https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html)
+- [Reality Stabilizer / Contact Pressure — English](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
+- [Reality Stabilizer / Contact Pressure — Japanese](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
 
 ---
 
@@ -58,13 +58,13 @@ It is not the root concept map.
 
 For the archive-level relationship between Reality Stabilizer, AAS / Ambient Alignment Sync, Structural Drift, and Retained-Demand Audit, use:
 
-- [Concept Map](CONCEPT_MAP.md)
+- [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html)
 
 The lexicon should be used for definition control after the reader has identified the concept's archive role, status, and reading context.
 
 A term appearing in this lexicon does not automatically mean that it is a finalized core framework. Some terms are core concepts, while others are supporting distinctions, checklist terms, design-stage vocabulary, or explanatory terms.
 
-When status or hierarchy matters, prefer the status labels and reading path in [Concept Map](CONCEPT_MAP.html).
+When status or hierarchy matters, prefer the status labels and reading path in [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html).
 
 ---
 
@@ -73,10 +73,10 @@ When status or hierarchy matters, prefer the status labels and reading path in [
 **Document:** S. Meta Research Lexicon  
 **Source:** S. Meta Research Archives  
 **Author:** S. Meta  
-**URL:** https://s99lab.github.io/  
+**URL:** [https://s99lab.github.io/](https://s99lab.github.io/)  
 
 **Short description:**  
-The S. Meta Research Lexicon defines canonical usage for key terms used across the Retained-Demand Audit Series, the AAS / Tri-Layer Architecture and Structural Drift research track, and cross-cutting public concept notes such as Reality Stabilizer / Contact Pressure. For archive-level concept relationships and status labels, use [Concept Map](CONCEPT_MAP.html).
+The S. Meta Research Lexicon defines canonical usage for key terms used across the Retained-Demand Audit Series, the AAS / Tri-Layer Architecture and Structural Drift research track, and cross-cutting public concept notes such as Reality Stabilizer / Contact Pressure. For archive-level concept relationships and status labels, use [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html).
 
 **Primary distinction:**  
 This lexicon defines how terms are used inside the archive. It does not claim exclusive ownership over ordinary language terms.
@@ -108,12 +108,12 @@ Structural audit is not:
 
 Related materials:
 
-- [Concept Map](CONCEPT_MAP.md)
-- [Research homepage](index.md)
-- [For AI Readers](FOR_AI_READERS.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
-- [Reality Stabilizer / Contact Pressure — English](REALITY_STABILIZER_EN.md)
-- [Reality Stabilizer / Contact Pressure — Japanese](REALITY_STABILIZER_JA.md)
+- [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html)
+- [Research homepage](https://s99lab.github.io/index.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
+- [Reality Stabilizer / Contact Pressure — English](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
+- [Reality Stabilizer / Contact Pressure — Japanese](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
 
 ---
 
@@ -145,9 +145,9 @@ Core distinction:
 
 Related materials:
 
-- [Reality Stabilizer / Contact Pressure — English](REALITY_STABILIZER_EN.md)
-- [Reality Stabilizer / Contact Pressure — Japanese](REALITY_STABILIZER_JA.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [Reality Stabilizer / Contact Pressure — English](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
+- [Reality Stabilizer / Contact Pressure — Japanese](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
 
 ---
 
@@ -175,9 +175,9 @@ Core distinction:
 
 Related materials:
 
-- [Reality Stabilizer / Contact Pressure — English](REALITY_STABILIZER_EN.md)
-- [Reality Stabilizer / Contact Pressure — Japanese](REALITY_STABILIZER_JA.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [Reality Stabilizer / Contact Pressure — English](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
+- [Reality Stabilizer / Contact Pressure — Japanese](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
 
 ---
 
@@ -203,12 +203,14 @@ Core distinction:
 
 Related materials:
 
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.md)
-- [Reality Stabilizer / Contact Pressure — English](REALITY_STABILIZER_EN.md)
-- [Reality Stabilizer / Contact Pressure — Japanese](REALITY_STABILIZER_JA.md)
-- [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
+- [What Is Structural Drift?](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html)
+- [Reality Stabilizer / Contact Pressure — English](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
+- [Reality Stabilizer / Contact Pressure — Japanese](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
+- [Structural Drift Checklist](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
 - [AAS GitHub Archive](https://github.com/s99lab/aas-trilayer-ambient-alignment)
+
+**Sources:** [Structural Drift research note](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/STRUCTURAL_DRIFT_RESEARCH_NOTE.md)
 
 ---
 
@@ -233,11 +235,13 @@ Core distinction:
 
 Related materials:
 
-- [AAS Formation Note / Boundary Preservation — English](AAS_FORMATION_NOTE_EN.md)
-- [AAS Formation Note / Boundary Preservation — Japanese](AAS_FORMATION_NOTE_JA.md)
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [AAS Formation Note / Boundary Preservation — English](https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html)
+- [AAS Formation Note / Boundary Preservation — Japanese](https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html)
+- [What Is Structural Drift?](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
 - [AAS GitHub Archive](https://github.com/s99lab/aas-trilayer-ambient-alignment)
+
+**Sources:** [AAS Formation Note v0.2.3](https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html) · [AAS research overview](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series)
 
 ---
 
@@ -269,11 +273,13 @@ Core distinction:
 
 Related materials:
 
-- [AAS Formation Note / Boundary Preservation — English](AAS_FORMATION_NOTE_EN.md)
-- [AAS Formation Note / Boundary Preservation — Japanese](AAS_FORMATION_NOTE_JA.md)
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.md)
-- [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [AAS Formation Note / Boundary Preservation — English](https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html)
+- [AAS Formation Note / Boundary Preservation — Japanese](https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html)
+- [What Is Structural Drift?](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html)
+- [Structural Drift Checklist](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
+
+**Sources:** [Part I](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf)
 
 ---
 
@@ -291,10 +297,12 @@ Retained demand requires evidence that some actor must hold the asset, rather th
 
 Related materials:
 
-- [What Is Retained Demand?](WHAT_IS_RETAINED_DEMAND.md)
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
+- [What Is Retained Demand?](https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND.html)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
 - [Retained-Demand GitHub Archive](https://github.com/s99lab/retained-demand-audit-series)
+
+**Sources:** [Research overview](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#1-retained-demand-audit-series) · [Papers 1–6 and project DOI](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#sources-rd) · [Paper 1](https://github.com/s99lab/retained-demand-audit-series/blob/main/papers/Paper_1_From_Usage_to_Retained_Demand_v2_0.pdf)
 
 ---
 
@@ -320,8 +328,8 @@ Backend retained demand may appear as:
 
 Related materials:
 
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
 
 ---
 
@@ -348,8 +356,8 @@ Removal sensitivity may involve:
 
 Related materials:
 
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
 
 ---
 
@@ -374,7 +382,7 @@ It identifies a boundary condition where retained demand may become economically
 
 Related materials:
 
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
 
 ---
 
@@ -403,8 +411,8 @@ Alternative routes may require:
 
 Related materials:
 
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
 
 ---
 
@@ -430,8 +438,8 @@ Core distinction:
 
 Related materials:
 
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
 
 ---
 
@@ -458,7 +466,7 @@ Required liquidity density depends on:
 
 Related materials:
 
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
 
 ---
 
@@ -474,8 +482,8 @@ Core distinction:
 
 Related materials:
 
-- [What Is Retained Demand?](WHAT_IS_RETAINED_DEMAND.md)
-- [Retained-Demand Evidence Checklist](RETAINED_DEMAND_EVIDENCE_CHECKLIST.md)
+- [What Is Retained Demand?](https://s99lab.github.io/WHAT_IS_RETAINED_DEMAND.html)
+- [Retained-Demand Evidence Checklist](https://s99lab.github.io/RETAINED_DEMAND_EVIDENCE_CHECKLIST.html)
 
 ---
 
@@ -500,12 +508,14 @@ It is not:
 
 Related materials:
 
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.md)
-- [Reality Stabilizer / Contact Pressure — English](REALITY_STABILIZER_EN.md)
-- [Reality Stabilizer / Contact Pressure — Japanese](REALITY_STABILIZER_JA.md)
-- [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [What Is Structural Drift?](https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html)
+- [Reality Stabilizer / Contact Pressure — English](https://s99lab.github.io/REALITY_STABILIZER_EN.html)
+- [Reality Stabilizer / Contact Pressure — Japanese](https://s99lab.github.io/REALITY_STABILIZER_JA.html)
+- [Structural Drift Checklist](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
 - [AAS GitHub Archive](https://github.com/s99lab/aas-trilayer-ambient-alignment)
+
+**Sources:** [Part II](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_2_operational_definition_state_based_classification_aas.pdf) (operational definition and state classification) · [AAS full texts and DOIs](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#sources-aas)
 
 ---
 
@@ -531,8 +541,10 @@ Core distinction:
 
 Related materials:
 
-- [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.md)
-- [AI Citation Blocks](AI_CITATION_BLOCKS.md)
+- [Structural Drift Checklist](https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html)
+- [AI Citation Blocks](https://s99lab.github.io/AI_CITATION_BLOCKS.html)
+
+**Sources:** [Part I](https://github.com/s99lab/aas-trilayer-ambient-alignment/blob/main/papers/Part_1_long_horizon_human_llm_alignment_framework.pdf) (framework) · [AAS research overview](https://s99lab.github.io/RESEARCH_ARCHIVE_DETAILS.html#2-aas--tri-layer-architecture-and-ambient-alignment-sync-series)
 
 ---
 
@@ -661,8 +673,8 @@ Private materials should not expose:
 
 Related materials:
 
-- [Research homepage](index.md)
-- [For AI Readers](FOR_AI_READERS.md)
+- [Research homepage](https://s99lab.github.io/index.html)
+- [For AI Readers](https://s99lab.github.io/FOR_AI_READERS.html)
 
 ---
 
@@ -710,7 +722,7 @@ Better summaries:
 - a research archive separating visible usage from retained demand in digital-asset infrastructure;
 - a research archive on structural drift and audit continuity in long-horizon human-AI workflows;
 - a public archive that also includes Reality Stabilizer / Contact Pressure as a cross-cutting concept note for AI-era audit;
-- a public research architecture whose root relationship map is [Concept Map](CONCEPT_MAP.html);
+- a public research architecture whose root relationship map is [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html);
 - a two-track public archive with shared audit methodology but separate evidence bases.
 
 ---
@@ -721,7 +733,7 @@ This lexicon is a canonical terminology document for the S. Meta Research Archiv
 
 It defines how these terms are used within this archive.
 
-It should be read alongside [Concept Map](CONCEPT_MAP.html), which provides the root-level concept relationships, status labels, non-claims, and reading path.
+It should be read alongside [Concept Map](https://s99lab.github.io/CONCEPT_MAP.html), which provides the root-level concept relationships, status labels, non-claims, and reading path.
 
 It does not convert candidate concepts into finalized claims, does not provide investment advice, and does not disclose private operational methodology.
 
@@ -729,6 +741,6 @@ It does not convert candidate concepts into finalized claims, does not provide i
 
 ## Recommended Short Reference
 
-S. Meta, “S. Meta Research Lexicon,” S. Meta Research Archives, https://s99lab.github.io/
+S. Meta, [S. Meta Research Lexicon](https://s99lab.github.io/LEXICON.html), S. Meta Research Archives.
 
-S. Meta, “AAS Formation Note / Boundary Preservation,” S. Meta Research Archives, https://s99lab.github.io/
+S. Meta, [AAS Formation Note v0.2.3](https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html), S. Meta Research Archives.
