@@ -42,12 +42,21 @@ reading_category: MAIN
 
 ### 独立したJxivプレプリント
 
-| 区分 | 研究対象・問い | 主な参照先 |
-|---|---|---|
-| **横断概念：Reality Stabilizer** | 筋の通った説明は、現実の制度・責任・費用に触れているか。 | [日本語解説](https://s99lab.github.io/REALITY_STABILIZER_JA.html) ／ [DOI](https://doi.org/10.51094/jxiv.4696) |
-| **公開方法：SC v0.1** | 長い記録の構造変化候補をどこで検出できるか。 | [日本語解説](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR_JA.html) ／ [DOI](https://doi.org/10.51094/jxiv.6215) |
-| **独立論文：SC Evidence Audit** | 44件の遡及的改訂ペアで、候補記録と後日の意味確定をどう分離・追跡するか。 | [SCの研究展開](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR_JA.html) ／ [DOI](https://doi.org/10.51094/jxiv.6999) |
-| **公開方法：EAA** | 複数AIの証拠再構成をどう比較・監査するか。 | [日本語解説](https://s99lab.github.io/EMPIRICAL_AUDIT_ARCHITECTURE_JA.html) ／ [DOI](https://doi.org/10.51094/jxiv.6148) |
+**Reality Stabilizer / Contact Pressure**  
+筋の通った説明は、現実の制度・責任・費用に触れているか。  
+[日本語解説](https://s99lab.github.io/REALITY_STABILIZER_JA.html) ／ [DOI 10.51094/jxiv.4696](https://doi.org/10.51094/jxiv.4696)
+
+**Structure-Change Sensor（SC v0.1）**  
+長い記録の構造変化候補をどこで検出できるか。  
+[日本語解説](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR_JA.html) ／ [DOI 10.51094/jxiv.6215](https://doi.org/10.51094/jxiv.6215)
+
+**SC Evidence Audit（第2版）**  
+44件の遡及的改訂ペアで、候補記録と後日の意味確定をどう分離・追跡するか。  
+[SCの研究展開](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR_JA.html) ／ [DOI 10.51094/jxiv.6999](https://doi.org/10.51094/jxiv.6999)
+
+**Empirical Audit Architecture（EAA）**  
+複数AIの証拠再構成をどう比較・監査するか。  
+[日本語解説](https://s99lab.github.io/EMPIRICAL_AUDIT_ARCHITECTURE_JA.html) ／ [DOI 10.51094/jxiv.6148](https://doi.org/10.51094/jxiv.6148)
 
 SCとEAAはAASと問題領域が近い**別個の公開方法**です。AASがJxivに掲載されたと読み替えないでください。
 
