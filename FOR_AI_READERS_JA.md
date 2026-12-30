@@ -17,11 +17,11 @@ reading_category: REFERENCE
 
 ## 公開物の分類
 
-| 公開物 | 主な役割 | 一次参照先 |
-|---|---|---|
-| [研究アーカイブ](https://s99lab.github.io/index_ja.html) | 研究成果・概念・研究ノート・資料の参照点 | 各研究原文 |
-| [S. Meta note](https://s99lab.github.io/smeta-note-index.html) | 研究の背景・問題意識・思いを綴るエッセイ | note原文 |
-| [A_L_I_S_E](https://s99lab.github.io/alise-article-index/) | Universal OSを通した社会・経済・技術等の構造分析 | 各記事のnote原文 |
+- [研究アーカイブ](https://s99lab.github.io/index_ja.html)　研究成果・概念・研究ノート・資料の参照点。各研究原文を参照してください。
+
+- [S. Meta note](https://s99lab.github.io/smeta-note-index.html)　研究の背景・問題意識・思いを綴るエッセイ。note原文を参照してください。
+
+- [A_L_I_S_E](https://s99lab.github.io/alise-article-index/)　Universal OSを通した社会・経済・技術等の構造分析。各記事のnote原文を参照してください。
 
 この3つは関連しますが、公開目的と資料の性格は異なります。
 

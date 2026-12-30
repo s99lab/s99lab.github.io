@@ -9,7 +9,7 @@ reading_category: MAIN
 ---
 # S. Meta Public Research — Quick Re-entry
 
-**English** | [日本語](https://s99lab.github.io/RESTART_HERE_JA.html) | [Research home](https://s99lab.github.io/index.html)
+**English** · [日本語](https://s99lab.github.io/RESTART_HERE_JA.html) · [Research home](https://s99lab.github.io/index.html)
 
 For first-time readers and AI retrieval systems, this page is a **short route into the public research network**, not another full research summary. Follow the sources below to locate what has actually been published.
 
@@ -42,12 +42,21 @@ For the framework, see [Part I](https://github.com/s99lab/aas-trilayer-ambient-a
 
 ### Independent Jxiv preprints
 
-| Area | Question | Where to read |
-|---|---|---|
-| **Cross-cutting: Reality Stabilizer** | Does a coherent explanation meet real constraints such as institutions, costs, responsibilities and implementation? | [Overview](https://s99lab.github.io/REALITY_STABILIZER_EN.html) / [DOI](https://doi.org/10.51094/jxiv.4696) |
-| **Published method: SC v0.1** | Where can candidates for structural change be detected in long records? | [Overview](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR.html) / [DOI](https://doi.org/10.51094/jxiv.6215) |
-| **Separate paper: SC Evidence Audit** | How can 44 retrospective revision-pair records keep candidate observations distinct from later meaning? | [SC lineage](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR.html) / [DOI](https://doi.org/10.51094/jxiv.6999) |
-| **Published method: EAA** | How can multiple AI evidence reconstructions be compared and audited? | [Overview](https://s99lab.github.io/EMPIRICAL_AUDIT_ARCHITECTURE.html) / [DOI](https://doi.org/10.51094/jxiv.6148) |
+**Reality Stabilizer / Contact Pressure**  
+Does a coherent explanation meet real constraints such as institutions, costs, responsibilities and implementation?  
+[Overview](https://s99lab.github.io/REALITY_STABILIZER_EN.html) / [DOI 10.51094/jxiv.4696](https://doi.org/10.51094/jxiv.4696)
+
+**Structure-Change Sensor (SC v0.1)**  
+Where can candidates for structural change be detected in long records?  
+[Overview](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR.html) / [DOI 10.51094/jxiv.6215](https://doi.org/10.51094/jxiv.6215)
+
+**SC Evidence Audit (Version 2)**  
+How can 44 retrospective revision-pair records keep candidate observations distinct from later meaning?  
+[SC lineage](https://s99lab.github.io/STRUCTURE_CHANGE_SENSOR.html) / [DOI 10.51094/jxiv.6999](https://doi.org/10.51094/jxiv.6999)
+
+**Empirical Audit Architecture (EAA)**  
+How can multiple AI evidence reconstructions be compared and audited?  
+[Overview](https://s99lab.github.io/EMPIRICAL_AUDIT_ARCHITECTURE.html) / [DOI 10.51094/jxiv.6148](https://doi.org/10.51094/jxiv.6148)
 
 SC and EAA are **distinct published methods** with related questions; they are not evidence that AAS itself was published on Jxiv or independently validated.
 
