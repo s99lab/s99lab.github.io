@@ -4,14 +4,14 @@
   "noteProfile": "https://note.com/s99lab",
   "researchPortal": "https://s99lab.github.io/",
   "status": "verified-link-subset-not-exhaustive",
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "editorialPurpose": "Explain public research in accessible language and write about the questions and motivations behind it. Essays are not substitutes for research originals.",
   "canonicalContent": "Original note articles",
   "policy": {
     "linksOnly": true,
     "fullTextCopied": false
   },
-  "count": 20,
+  "count": 21,
   "articles": [
     {
       "id": "future-scope",
@@ -108,6 +108,15 @@
       "title": "ポスト知識社会 ―― 第7章｜人間は何をするのか",
       "url": "https://note.com/s99lab/n/n1d47385963e6",
       "datePublished": "2026-12-31",
+      "category": "series",
+      "collection": "ポスト知識社会 ―― Post-Knowledge Society",
+      "verification": "note_page"
+    },
+    {
+      "id": "post-knowledge-epilogue",
+      "title": "ポスト知識社会 ―― 終章｜まだ名前のない社会",
+      "url": "https://note.com/s99lab/n/nbc313490ae21",
+      "datePublished": "2027-01-01",
       "category": "series",
       "collection": "ポスト知識社会 ―― Post-Knowledge Society",
       "verification": "note_page"
@@ -221,7 +230,8 @@
         "post-knowledge-chapter-4",
         "post-knowledge-chapter-5",
         "post-knowledge-chapter-6",
-        "post-knowledge-chapter-7"
+        "post-knowledge-chapter-7",
+        "post-knowledge-epilogue"
       ]
     },
     {
