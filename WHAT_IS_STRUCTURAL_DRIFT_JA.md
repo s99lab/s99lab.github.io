@@ -2,6 +2,8 @@
 layout: s99lab-article
 lang: ja
 title: "Structural Drift（構造的ドリフト）とは何か"
+seo_title: "AIとの協働で誰が何を決めたのか｜構造的ドリフトとは"
+description: "予算確保を条件に同意した案が、AIとのやり取りを要約するうちに「実施決定」に変わる。具体例から、判断の前提が記録から抜け落ちる過程と、後から確かめる方法を解説します。"
 canonical_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html
 alternate_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html
 alternate_lang: en
@@ -66,6 +68,8 @@ Tri-Layer ArchitectureとAmbient Alignment Syncは、この課題の異なる側
 これはAIの意識や著者性の主張ではなく、単なるプロンプト技術の説明でもありません。AI支援そのものを否定するのではなく、長期的に点検可能な形を探究しています。研究アーカイブの内容は継続的に更新・検証されます。
 
 ## 次に読むもの
+
+自分の仕事の記録を振り返るには、[構造的ドリフト点検表](STRUCTURAL_DRIFT_CHECKLIST_JA.html)をご利用ください。
 
 - [AAS / Tri-Layer 研究アーカイブ（主に英語）](https://github.com/s99lab/aas-trilayer-ambient-alignment)
 - [AAS Formation Note｜日本語](AAS_FORMATION_NOTE_JA.html)

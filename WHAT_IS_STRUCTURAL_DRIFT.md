@@ -2,6 +2,8 @@
 layout: s99lab-article
 lang: en
 title: "What Is Structural Drift?"
+seo_title: "Who made the decision? Structural drift in human–AI collaboration"
+description: "An AI proposal becomes an approved plan after repeated summaries drop a condition. Learn how to trace who decided what and which assumptions still apply."
 canonical_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT.html
 alternate_url: https://s99lab.github.io/WHAT_IS_STRUCTURAL_DRIFT_JA.html
 alternate_lang: ja
@@ -115,6 +117,8 @@ It is **not** a completed theory. The series is an active research archive, and 
 ---
 
 ## Where to go next
+
+To review a decision in your own project, use the [Structural Drift Checklist](STRUCTURAL_DRIFT_CHECKLIST.html).
 
 If this framing resonates, the research archive is the place to continue:
 

@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }} | s99Lab</title>
+  <title>{{ page.seo_title | default: page.title | escape }} | s99Lab</title>
+  {% if page.description and page.description != empty %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
   <meta property="og:site_name" content="s99Lab">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/s99lab-favicon.png">
   <link rel="canonical" href="{{ page.canonical_url | escape }}">

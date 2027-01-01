@@ -2,6 +2,8 @@
 layout: s99lab-article
 lang: en
 title: "AAS Formation Note v0.2.3"
+seo_title: "How can people retain judgment in long-term AI collaboration? | AAS"
+description: "How do you distinguish an AI suggestion from your own decision? The AAS Formation Note explores how people can review and revise judgments over time."
 canonical_url: https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html
 alternate_url: https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html
 alternate_lang: ja
