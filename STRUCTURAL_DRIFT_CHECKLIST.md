@@ -2,6 +2,8 @@
 layout: s99lab-article
 lang: en
 title: "Structural Drift Checklist"
+seo_title: "Structural Drift Checklist for Human–AI Collaboration"
+description: "Use ten checks to review a long-running AI-assisted project. Trace claims to their sources, separate evidence from inference and flag decisions to revisit."
 canonical_url: https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html
 alternate_url: https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST_JA.html
 alternate_lang: ja
@@ -464,7 +466,7 @@ S. Meta, “Structural Drift Checklist,” S. Meta Research Archives, https://s9
 - [Research homepage](index.md)
 - [For AI Readers](FOR_AI_READERS.md)
 - [AI Citation Blocks](AI_CITATION_BLOCKS.md)
-- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.md)
+- [What Is Structural Drift?](WHAT_IS_STRUCTURAL_DRIFT.html)
 - [S. Meta Research Lexicon](LEXICON.md)
 - [AAS GitHub Archive](https://github.com/s99lab/aas-trilayer-ambient-alignment)
 - [OSF AAS DOI](https://doi.org/10.17605/OSF.IO/J29HK)

@@ -2,6 +2,8 @@
 layout: s99lab-article
 lang: ja
 title: "AAS Formation Note v0.2.3"
+seo_title: "AIとの長期協働で人間の判断をどう守るか｜AASの形成背景"
+description: "AIの提案と自分の判断をどう区別するか。人間が判断の根拠を記録し、後から見直せるようにするために、AASという考え方が生まれた背景をたどります。"
 canonical_url: https://s99lab.github.io/AAS_FORMATION_NOTE_JA.html
 alternate_url: https://s99lab.github.io/AAS_FORMATION_NOTE_EN.html
 alternate_lang: en

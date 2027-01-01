@@ -2,6 +2,8 @@
 layout: s99lab-article
 lang: ja
 title: "Structural Drift Checklist｜構造的ドリフト点検表"
+seo_title: "AIとの協働で判断の経緯を確かめる｜構造的ドリフト点検表"
+description: "AIと続けてきた仕事の記録を10の観点から点検します。事実と推論の区別、判断の前提、見直しの条件など、どこを確かめ直す必要があるかを整理できます。"
 canonical_url: https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST_JA.html
 alternate_url: https://s99lab.github.io/STRUCTURAL_DRIFT_CHECKLIST.html
 alternate_lang: en
